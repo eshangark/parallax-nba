@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": "2026-27",
   "status": "live",
-  "published_at": "2026-12-05T13:23:19.799948+00:00",
+  "published_at": "2026-12-05T21:55:07.233500+00:00",
   "coverage": {
     "start": "2026-10-20",
     "end": "2026-12-04",
@@ -65412,8 +65412,8 @@
       "away": "Boston Celtics",
       "home_rating": 1652.750973793129,
       "away_rating": 1635.1359053069104,
-      "home_probability": 0.5050639306436514,
-      "away_probability": 0.4949360693563486,
+      "home_probability": 0.5035443960085756,
+      "away_probability": 0.4964556039914244,
       "home_context": {
         "rest": 2,
         "travel": 0.0,
@@ -65439,8 +65439,8 @@
           "status": "carryover_elo"
         },
         "injury": {
-          "home_probability": 0.5050639306436514,
-          "away_probability": 0.4949360693563486,
+          "home_probability": 0.5035443960085756,
+          "away_probability": 0.4964556039914244,
           "model_version": "1.0.0/injury",
           "status": "partial_or_unsubmitted"
         },
@@ -65457,25 +65457,25 @@
         "away": "unavailable"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
           0.27963192033440787,
-          0.3497411686434738,
-          0.5231429198729479,
+          0.3714911443090418,
+          0.5426489451487383,
           0.0,
           0.0,
-          0.03982639532930553,
-          0.035671574358168485,
+          0.0,
+          0.0,
           0.0,
           0.0,
           1.0,
           1.0,
           1.0,
-          5.0,
+          4.0,
           1.0,
           1.0,
           1.0,
@@ -65516,18 +65516,18 @@
           0.0,
           0.0,
           0.0,
-          0.3497411686434738,
-          0.5231429198729479,
+          0.3714911443090418,
+          0.5426489451487383,
           0.0,
           0.0,
-          0.03982639532930553,
-          0.035671574358168485,
+          0.0,
+          0.0,
           0.0,
           0.0,
           1.0,
           1.0,
           1.0,
-          5.0,
+          4.0,
           1.0,
           1.0,
           1.0,
@@ -65554,12 +65554,12 @@
             {
               "athlete": "5107818",
               "name": "Jones, Isaac",
-              "status": "Questionable"
+              "status": "Out"
             },
             {
               "athlete": "5258459",
               "name": "Okorie, Ebuka",
-              "status": "Questionable"
+              "status": "Available"
             },
             {
               "athlete": null,
@@ -65574,18 +65574,18 @@
           ]
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "f5c74b2cb5c51be637ba32baed9e60492f10511a642c01ce0b3a6bdee21db5b6",
+      "input_signature": "e440794d5fa7e134c4d90f17d01cc44c6141ecff9a4904ea5a24c906e729f744",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "8",
       "away_id": "2",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "5ba56e9738c493aa47e1e3510c84834580c34ef1073a08241bba961a480aec05"
+      "forecast_id": "7661ed4ec11105dd16b02d533ef4260c1263ec6bcd8b8c39c6fac7cf29625cc1"
     },
     {
       "game_id": "401909453",
@@ -65594,8 +65594,8 @@
       "away": "Memphis Grizzlies",
       "home_rating": 1649.4913918303816,
       "away_rating": 1530.7013195096697,
-      "home_probability": 0.5842364120221062,
-      "away_probability": 0.4157635879778938,
+      "home_probability": 0.5945720195351385,
+      "away_probability": 0.4054279804648615,
       "home_context": {
         "rest": 1,
         "travel": 0.0,
@@ -65621,8 +65621,8 @@
           "status": "carryover_elo"
         },
         "injury": {
-          "home_probability": 0.5842364120221062,
-          "away_probability": 0.4157635879778938,
+          "home_probability": 0.5945720195351385,
+          "away_probability": 0.4054279804648615,
           "model_version": "1.0.0/injury",
           "status": "complete"
         },
@@ -65639,25 +65639,25 @@
         "away": "submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
           0.856273136528664,
-          -0.08883084169180455,
-          -0.10010615830350028,
-          0.0,
-          0.0,
-          0.19365770136628147,
-          0.2358434105628471,
+          0.033345404156771286,
+          0.0387571716815992,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
           1.0,
           1.0,
           1.0,
@@ -65698,18 +65698,18 @@
           0.0,
           0.0,
           0.0,
-          -0.08883084169180455,
-          -0.10010615830350028,
-          0.0,
-          0.0,
-          0.19365770136628147,
-          0.2358434105628471,
+          0.033345404156771286,
+          0.0387571716815992,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
           1.0,
           1.0,
           1.0,
@@ -65761,7 +65761,7 @@
             {
               "athlete": "3995",
               "name": "Holiday, Jrue",
-              "status": "Questionable"
+              "status": "Out"
             },
             {
               "athlete": "4578893",
@@ -65781,7 +65781,7 @@
             {
               "athlete": "4066211",
               "name": "Williams III, Robert",
-              "status": "Questionable"
+              "status": "Available"
             },
             {
               "athlete": null,
@@ -65791,18 +65791,18 @@
           ]
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "4b62de23a788de2c943db56cf9eb2853577bb319e15003fa1c35f9d7f9ae3bfb",
+      "input_signature": "4f77d50dee5feb12c78b6360b7df6b8aafa99aa27a130df4d17d82af34f3a44c",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "22",
       "away_id": "29",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "f1917fba8f2468da4b801597419994a541ae5bb4f52ecf891d005b87da41b63b"
+      "forecast_id": "6b44c23bc08aa3e91ec055b249c84e02258f06343b1fc2dbd75b2b886f793c53"
     },
     {
       "game_id": "401937096",
@@ -65856,9 +65856,9 @@
         "away": "not_submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
@@ -65946,18 +65946,18 @@
           "players": []
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "6e6850b6f36ceee7acbc0fb7b9e856d418f37d151452ea5480914921098c45aa",
+      "input_signature": "524fa3de104ba64bf0305ff02cd466833fcab4d39ba07337137e29d03d0b4e04",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "10",
       "away_id": "21",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "271a6476f0938c6f3b9769ba77ca5120633268e97e4fd5eccb9f8bd59cac5f22"
+      "forecast_id": "c4cbad6a307334657b09501fa69e4ad29e1e9c377a760799f299140fa10621ae"
     },
     {
       "game_id": "401937097",
@@ -66011,9 +66011,9 @@
         "away": "not_submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
@@ -66101,18 +66101,18 @@
           "players": []
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "0c19e18a4d932004b79affac423cbc0bf2d704e91b77966d6646fd089b6e0f74",
+      "input_signature": "9fad14d8daf7f8fca083490b0f86842b37c4a7fb2899710838ac6a8cde08e6c4",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "26",
       "away_id": "15",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "6facbcc322904d8c769398dda94a40046f246b56ce745139b28f2f4b8f3f417f"
+      "forecast_id": "0d1ac5c84fd8184f80bfb0b545d556e41e029eb483ebd40a06bd47b351764fc8"
     },
     {
       "game_id": "401937098",
@@ -66121,8 +66121,8 @@
       "away": "Orlando Magic",
       "home_rating": 1499.861917742888,
       "away_rating": 1534.7493307067382,
-      "home_probability": 0.4640864133900192,
-      "away_probability": 0.5359135866099808,
+      "home_probability": 0.3473052816333909,
+      "away_probability": 0.6526947183666091,
       "home_context": {
         "rest": 2,
         "travel": 495.9951203796784,
@@ -66148,14 +66148,14 @@
           "status": "carryover_elo"
         },
         "injury": {
-          "home_probability": 0.4640864133900192,
-          "away_probability": 0.5359135866099808,
+          "home_probability": 0.3473052816333909,
+          "away_probability": 0.6526947183666091,
           "model_version": "1.0.0/injury",
           "status": "partial_or_unsubmitted"
         },
         "boosted": {
-          "home_probability": 0.5535335420320372,
-          "away_probability": 0.4464664579679628,
+          "home_probability": 0.5356970777207651,
+          "away_probability": 0.46430292227923486,
           "model_version": "1.0.0/boosted",
           "status": "partial_or_unsubmitted"
         }
@@ -66163,34 +66163,34 @@
       "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
       "injury_coverage": {
         "home": "not_submitted",
-        "away": "not_submitted"
+        "away": "submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
           -0.068599728007948,
+          -0.31839983646953207,
+          -0.34308509566406376,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -5.0,
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
+          1.0,
+          1.0,
+          1.0
         ],
         "boosted": [
           -0.068599728007948,
@@ -66225,49 +66225,80 @@
           0.0,
           0.0,
           0.0,
+          -0.31839983646953207,
+          -0.34308509566406376,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -5.0,
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
+          1.0,
+          1.0,
+          1.0
         ]
       },
       "injury_status": "partial_or_unsubmitted",
       "injury_report": {
         "19": {
-          "submitted": false,
-          "players": []
+          "submitted": true,
+          "players": [
+            {
+              "athlete": "4432573",
+              "name": "Banchero, Paolo",
+              "status": "Out"
+            },
+            {
+              "athlete": "4397204",
+              "name": "Castleton, Colin",
+              "status": "Out"
+            },
+            {
+              "athlete": "4065654",
+              "name": "Isaac, Jonathan",
+              "status": "Out"
+            },
+            {
+              "athlete": "4593034",
+              "name": "Morales, Alex",
+              "status": "Out"
+            },
+            {
+              "athlete": null,
+              "name": "Nelson, Izaiyah",
+              "status": "Out"
+            },
+            {
+              "athlete": "5214637",
+              "name": "Penda, Noah",
+              "status": "Out"
+            }
+          ]
         },
         "5": {
           "submitted": false,
           "players": []
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "932a3dc4f1e6d0dfecf481fe823707d1f4ed014c321046cd23e64317d32710e0",
+      "input_signature": "2f1fa6f971b784065d5ec2914cc280bdbb4d6b334160666b410352f18ed5d6a8",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "5",
       "away_id": "19",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "8efb3b3a9b3ff4cbcc40beb62da627aeab68f8830e72edd7faa37938d7383b8d"
+      "forecast_id": "dd1221563dcaa2bc1a7e5d1b43ea6c1da2d58489b087c9893ff7ac5f34aef217"
     },
     {
       "game_id": "401937099",
@@ -66276,8 +66307,8 @@
       "away": "Washington Wizards",
       "home_rating": 1552.5073676328775,
       "away_rating": 1299.3756709399302,
-      "home_probability": 0.7581701921801732,
-      "away_probability": 0.24182980781982677,
+      "home_probability": 0.7537039689383134,
+      "away_probability": 0.24629603106168663,
       "home_context": {
         "rest": 3,
         "travel": 1178.055344144694,
@@ -66303,14 +66334,14 @@
           "status": "carryover_elo"
         },
         "injury": {
-          "home_probability": 0.7581701921801732,
-          "away_probability": 0.24182980781982677,
+          "home_probability": 0.7537039689383134,
+          "away_probability": 0.24629603106168663,
           "model_version": "1.0.0/injury",
           "status": "partial_or_unsubmitted"
         },
         "boosted": {
-          "home_probability": 0.7940428358007854,
-          "away_probability": 0.20595716419921462,
+          "home_probability": 0.78396254442152,
+          "away_probability": 0.21603745557847998,
           "model_version": "1.0.0/boosted",
           "status": "partial_or_unsubmitted"
         }
@@ -66318,32 +66349,32 @@
       "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
       "injury_coverage": {
         "home": "not_submitted",
-        "away": "not_submitted"
+        "away": "submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
           1.428491075926738,
+          -0.33279106963126687,
+          -0.3614907046932712,
+          0.0,
+          0.0,
+          -0.060969887093151674,
+          -0.05967228624347907,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          -6.0,
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
+          1.0,
           0.0,
           0.0
         ],
@@ -66380,22 +66411,22 @@
           0.0,
           0.0,
           0.0,
+          -0.33279106963126687,
+          -0.3614907046932712,
+          0.0,
+          0.0,
+          -0.060969887093151674,
+          -0.05967228624347907,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          -6.0,
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
+          1.0,
           0.0,
           0.0
         ]
@@ -66403,26 +66434,57 @@
       "injury_status": "partial_or_unsubmitted",
       "injury_report": {
         "27": {
-          "submitted": false,
-          "players": []
+          "submitted": true,
+          "players": [
+            {
+              "athlete": "4278129",
+              "name": "Ayton, Deandre",
+              "status": "Questionable"
+            },
+            {
+              "athlete": "4432187",
+              "name": "Beekman, Reece",
+              "status": "Out"
+            },
+            {
+              "athlete": "4432907",
+              "name": "Champagnie, Justin",
+              "status": "Out"
+            },
+            {
+              "athlete": "5105841",
+              "name": "Okpara, Felix",
+              "status": "Out"
+            },
+            {
+              "athlete": "4997537",
+              "name": "Vukcevic, Tristan",
+              "status": "Out"
+            },
+            {
+              "athlete": "4606840",
+              "name": "Watkins, Jamir",
+              "status": "Out"
+            }
+          ]
         },
         "18": {
           "submitted": false,
           "players": []
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "aee57efa865ac12687ab80c9c97b6cda11c33b8e43cb4ca247e20ca2caee89e1",
+      "input_signature": "4f8c0703cf27f3cea9ede78e4ac3f1062520f0401d427aa5d57c8098246771d6",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "18",
       "away_id": "27",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "6ededf527bd355be17a044668b70776b8afea7379dfc35dd43959f7955643da3"
+      "forecast_id": "3ab6c4fd5330ba7906eb5d8fd2b5c9cfc726523d91b38d9b3ab1367bdbbe117d"
     },
     {
       "game_id": "401937100",
@@ -66476,9 +66538,9 @@
         "away": "not_submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
@@ -66566,18 +66628,18 @@
           "players": []
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "e2f9fd8544d234346c2054ecb947f23081833b352c28df62f371b386b7a51ef3",
+      "input_signature": "2ceaccffc10d6bfdb5a7521b5e8d8c8dda439b92835e063ba3a8e084e067ab24",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "16",
       "away_id": "12",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "35a11ae26da06bbc13c6df9499ead70af572a9e0b96c5c59859c555fffffeb9e"
+      "forecast_id": "4f04a7483cdc13294799735dd585597e0c0a93a0bac60b83b9f8b2fc2f6dfeda"
     },
     {
       "game_id": "401937101",
@@ -66631,9 +66693,9 @@
         "away": "not_submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
@@ -66721,18 +66783,18 @@
           "players": []
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "f1693156f8b9c43c4f81df27adeea1412fb10220b38ba0ce63dcdb4f1f569542",
+      "input_signature": "b20698d4b660205f8371b6d83a0f574edf343a198ce3737eb9c8bf2bef10f98e",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "25",
       "away_id": "13",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "ef805690f503b5e4cadbe64c7b14df096e06fc9bbc957e898c0374311d8d38dd"
+      "forecast_id": "975e70a2cf30d9742bab675ada721521f05e8b4ecec50bb5e19de5be3bf9c963"
     },
     {
       "game_id": "401937102",
@@ -66786,9 +66848,9 @@
         "away": "not_submitted"
       },
       "injury_source": {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       },
       "forecast_features": {
         "injury": [
@@ -66876,18 +66938,18 @@
           "players": []
         }
       },
-      "issued_at": "2026-12-05T13:23:19.799948+00:00",
-      "forecast_cutoff": "2026-12-05T13:23:19.799948+00:00",
+      "issued_at": "2026-12-05T21:55:07.233500+00:00",
+      "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
       "kind": "issued_live",
       "forecast_policy_version": "after-game-v3",
-      "input_signature": "d021dc10a8783bf2e7509e95fb82267b1825c37b3e2685bdfd506d3744033b94",
+      "input_signature": "ebf38dce25f1a4f89ae94443e9c5053d235f07342c9850ec540224d2eef2a453",
       "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
       "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
       "home_id": "7",
       "away_id": "23",
       "scheduled_context_projected": false,
       "eligible_for_evaluation": true,
-      "forecast_id": "57d670a8c1a65d6cdf7a15407ab79b0fb72d3c322365a5349922eba4732e73c0"
+      "forecast_id": "d97f80fb26033089e943eea5cbd4a7d8c282d4bea693fb493c4e2d34501fa193"
     },
     {
       "game_id": "401937103",
@@ -715430,6 +715492,1552 @@
         "scheduled_context_projected": true,
         "eligible_for_evaluation": true,
         "forecast_id": "ec4de99fc498d57974937a037622168c5aefd4e197929fd3fd1daf6365ba5dfd"
+      },
+      {
+        "game_id": "401909452",
+        "start": "2026-12-06T00:30Z",
+        "home": "Detroit Pistons",
+        "away": "Boston Celtics",
+        "home_rating": 1652.750973793129,
+        "away_rating": 1635.1359053069104,
+        "home_probability": 0.5035443960085756,
+        "away_probability": 0.4964556039914244,
+        "home_context": {
+          "rest": 2,
+          "travel": 0.0,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 2,
+          "travel": 984.2497785217657,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.5710128957559788,
+        "away_sos": 0.6051002540132975,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.5694559819963368,
+        "base_away_probability": 0.43054401800366315,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.5694559819963368,
+            "away_probability": 0.43054401800366315,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.5035443960085756,
+            "away_probability": 0.4964556039914244,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.4605357036822949,
+            "away_probability": 0.5394642963177051,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "submitted",
+          "away": "unavailable"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            0.27963192033440787,
+            0.3714911443090418,
+            0.5426489451487383,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            4.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boosted": [
+            0.27963192033440787,
+            0,
+            0.0,
+            0,
+            -0.9842497785217658,
+            0.0,
+            0.0,
+            2,
+            2,
+            -0.22175873180244565,
+            -2.461938237771772,
+            -0.923708809662366,
+            -2.398831787788123,
+            -1.0138659059332369,
+            -1.6905881520326094,
+            -0.923708809662366,
+            0.003363048746284014,
+            0.010985021587841537,
+            -0.03206170364343075,
+            -0.031592430215652834,
+            0.07980385353816288,
+            -0.001781269072022737,
+            0.02085985608442706,
+            1.3332667666198574,
+            2.215698150210855,
+            0.43769388088438177,
+            -0.08978215767634856,
+            -0.07180152143845098,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3714911443090418,
+            0.5426489451487383,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            4.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "8": {
+            "submitted": true,
+            "players": [
+              {
+                "athlete": "4432166",
+                "name": "Cunningham, Cade",
+                "status": "Out"
+              },
+              {
+                "athlete": "4433621",
+                "name": "Duren, Jalen",
+                "status": "Out"
+              },
+              {
+                "athlete": "5107818",
+                "name": "Jones, Isaac",
+                "status": "Out"
+              },
+              {
+                "athlete": "5258459",
+                "name": "Okorie, Ebuka",
+                "status": "Available"
+              },
+              {
+                "athlete": null,
+                "name": "Onyenso, Ugonna",
+                "status": "Out"
+              },
+              {
+                "athlete": "2990962",
+                "name": "Prince, Taurean",
+                "status": "Out"
+              }
+            ]
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "e440794d5fa7e134c4d90f17d01cc44c6141ecff9a4904ea5a24c906e729f744",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "8",
+        "away_id": "2",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "7661ed4ec11105dd16b02d533ef4260c1263ec6bcd8b8c39c6fac7cf29625cc1"
+      },
+      {
+        "game_id": "401909453",
+        "start": "2026-12-06T03:00Z",
+        "home": "Portland Trail Blazers",
+        "away": "Memphis Grizzlies",
+        "home_rating": 1649.4913918303816,
+        "away_rating": 1530.7013195096697,
+        "home_probability": 0.5945720195351385,
+        "away_probability": 0.4054279804648615,
+        "home_context": {
+          "rest": 1,
+          "travel": 0.0,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 2,
+          "travel": 3161.0942680713783,
+          "timezone_change": -3.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.5731206936310906,
+        "away_sos": 0.6177093295373928,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.7018814181104137,
+        "base_away_probability": 0.2981185818895863,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.7018814181104137,
+            "away_probability": 0.2981185818895863,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.5945720195351385,
+            "away_probability": 0.4054279804648615,
+            "model_version": "1.0.0/injury",
+            "status": "complete"
+          },
+          "boosted": {
+            "home_probability": 0.6921677248066785,
+            "away_probability": 0.30783227519332146,
+            "model_version": "1.0.0/boosted",
+            "status": "complete"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "submitted",
+          "away": "submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            0.856273136528664,
+            0.033345404156771286,
+            0.0387571716815992,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "boosted": [
+            0.856273136528664,
+            -1,
+            0.0,
+            0,
+            -3.1610942680713783,
+            3.0,
+            -3.0,
+            1,
+            2,
+            3.3752809349628548,
+            -3.2592707561129908,
+            4.642803311306282,
+            -0.9502282790565206,
+            5.613782132549318,
+            0.8356112584739124,
+            4.642803311306282,
+            -0.006594451014423908,
+            -0.0026098212727515557,
+            0.019365619639130804,
+            0.03227308421009534,
+            -0.09620269451695651,
+            0.0007654359687888634,
+            -0.014854545941848318,
+            1.893912875967402,
+            -2.8412673778258437,
+            1.396430858550744,
+            0.030591502770071277,
+            0.028126953260643073,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.033345404156771286,
+            0.0387571716815992,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "injury_status": "complete",
+        "injury_report": {
+          "29": {
+            "submitted": true,
+            "players": [
+              {
+                "athlete": "5041935",
+                "name": "Boozer, Cameron",
+                "status": "Out"
+              },
+              {
+                "athlete": "2991070",
+                "name": "Grant, Jerami",
+                "status": "Out"
+              },
+              {
+                "athlete": "5105550",
+                "name": "Jackson, GG",
+                "status": "Out"
+              },
+              {
+                "athlete": "5231919",
+                "name": "Lopez, Karim",
+                "status": "Out"
+              },
+              {
+                "athlete": "4431785",
+                "name": "Pippen Jr., Scotty",
+                "status": "Out"
+              },
+              {
+                "athlete": null,
+                "name": "Saunders, Richie",
+                "status": "Out"
+              }
+            ]
+          },
+          "22": {
+            "submitted": true,
+            "players": [
+              {
+                "athlete": "3995",
+                "name": "Holiday, Jrue",
+                "status": "Out"
+              },
+              {
+                "athlete": "4578893",
+                "name": "Krejci, Vit",
+                "status": "Out"
+              },
+              {
+                "athlete": "6606",
+                "name": "Lillard, Damian",
+                "status": "Out"
+              },
+              {
+                "athlete": "4914336",
+                "name": "Sharpe, Shaedon",
+                "status": "Out"
+              },
+              {
+                "athlete": "4066211",
+                "name": "Williams III, Robert",
+                "status": "Available"
+              },
+              {
+                "athlete": null,
+                "name": "Yang, Hansen",
+                "status": "Out"
+              }
+            ]
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "4f77d50dee5feb12c78b6360b7df6b8aafa99aa27a130df4d17d82af34f3a44c",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "22",
+        "away_id": "29",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "6b44c23bc08aa3e91ec055b249c84e02258f06343b1fc2dbd75b2b886f793c53"
+      },
+      {
+        "game_id": "401937096",
+        "start": "2026-12-06T20:30Z",
+        "home": "Houston Rockets",
+        "away": "Phoenix Suns",
+        "home_rating": 1679.8123018897757,
+        "away_rating": 1483.2613176733173,
+        "home_probability": 0.7256752331160677,
+        "away_probability": 0.27432476688393226,
+        "home_context": {
+          "rest": 4,
+          "travel": 0.0,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 3,
+          "travel": 1632.6634116010257,
+          "timezone_change": 1.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.4757287398591747,
+        "away_sos": 0.6740937038367868,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.7739603438216719,
+        "base_away_probability": 0.2260396561783281,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.7739603438216719,
+            "away_probability": 0.2260396561783281,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.7256752331160677,
+            "away_probability": 0.27432476688393226,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.7800415802920283,
+            "away_probability": 0.2199584197079717,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "not_submitted",
+          "away": "not_submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            1.230810183209764,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boosted": [
+            1.230810183209764,
+            1,
+            0.0,
+            0,
+            -1.6326634116010257,
+            -1.0,
+            -1.0,
+            4,
+            3,
+            9.517111032124859,
+            5.976201570209787,
+            8.909336042512011,
+            4.844405757828692,
+            7.585226530981955,
+            3.7444952706217887,
+            8.909336042512011,
+            0.03714756984333656,
+            0.04045678188642221,
+            0.03849819678818345,
+            0.03489819681287398,
+            0.21971550975572107,
+            0.0030976226315717614,
+            -0.004670328899014975,
+            6.5465705196122315,
+            -1.8366554769258983,
+            -1.3449148136139257,
+            -0.052016579067414526,
+            0.07352069458488797,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "21": {
+            "submitted": false,
+            "players": []
+          },
+          "10": {
+            "submitted": false,
+            "players": []
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "524fa3de104ba64bf0305ff02cd466833fcab4d39ba07337137e29d03d0b4e04",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "10",
+        "away_id": "21",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "c4cbad6a307334657b09501fa69e4ad29e1e9c377a760799f299140fa10621ae"
+      },
+      {
+        "game_id": "401937097",
+        "start": "2026-12-06T22:00Z",
+        "home": "Utah Jazz",
+        "away": "Milwaukee Bucks",
+        "home_rating": 1306.0227488474636,
+        "away_rating": 1366.5045523305946,
+        "home_probability": 0.4386988747433636,
+        "away_probability": 0.5613011252566364,
+        "home_context": {
+          "rest": 2,
+          "travel": 1021.5222934216877,
+          "timezone_change": 1.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 3,
+          "travel": 1994.2418390751536,
+          "timezone_change": -1.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.3487687622186677,
+        "away_sos": 0.36001620098028414,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.4531577110762403,
+        "base_away_probability": 0.5468422889237596,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.4531577110762403,
+            "away_probability": 0.5468422889237596,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.4386988747433636,
+            "away_probability": 0.5613011252566364,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.5609253214008247,
+            "away_probability": 0.43907467859917526,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "not_submitted",
+          "away": "not_submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            -0.18792022781877982,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boosted": [
+            -0.18792022781877982,
+            -1,
+            0.0,
+            1,
+            -0.972719545653466,
+            2.0,
+            0.0,
+            2,
+            3,
+            -1.0389666380810043,
+            0.26517240281352183,
+            0.7307673447695251,
+            2.8209572076774236,
+            0.5233516381993413,
+            3.8836938160759393,
+            0.7307673447695251,
+            -0.006880950104838246,
+            0.0007807695971351336,
+            -0.01174441955132205,
+            0.004237977451844177,
+            -0.15596074438207674,
+            0.009944309585393829,
+            0.01206815157977316,
+            -0.5542730776831775,
+            -1.0555806825035745,
+            1.7321204107267505,
+            0.08068607961943786,
+            0.07112970711297073,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "15": {
+            "submitted": false,
+            "players": []
+          },
+          "26": {
+            "submitted": false,
+            "players": []
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "9fad14d8daf7f8fca083490b0f86842b37c4a7fb2899710838ac6a8cde08e6c4",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "26",
+        "away_id": "15",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "0d1ac5c84fd8184f80bfb0b545d556e41e029eb483ebd40a06bd47b351764fc8"
+      },
+      {
+        "game_id": "401937098",
+        "start": "2026-12-06T23:00Z",
+        "home": "Cleveland Cavaliers",
+        "away": "Orlando Magic",
+        "home_rating": 1499.861917742888,
+        "away_rating": 1534.7493307067382,
+        "home_probability": 0.3473052816333909,
+        "away_probability": 0.6526947183666091,
+        "home_context": {
+          "rest": 2,
+          "travel": 495.9951203796784,
+          "timezone_change": 1.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 3,
+          "travel": 1649.325019154877,
+          "timezone_change": 1.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.49018069490895577,
+        "away_sos": 0.4720991075240087,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.48285679035570916,
+        "base_away_probability": 0.5171432096442908,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.48285679035570916,
+            "away_probability": 0.5171432096442908,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.3473052816333909,
+            "away_probability": 0.6526947183666091,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.5356970777207651,
+            "away_probability": 0.46430292227923486,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "not_submitted",
+          "away": "submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            -0.068599728007948,
+            -0.31839983646953207,
+            -0.34308509566406376,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "boosted": [
+            -0.068599728007948,
+            -1,
+            0.0,
+            1,
+            -1.1533298987751988,
+            0.0,
+            0.0,
+            2,
+            3,
+            -3.9268114030372026,
+            -6.5468174376386585,
+            -0.515940889361696,
+            -3.4731211794346804,
+            1.8359170518768606,
+            -1.6039245005464835,
+            -0.515940889361696,
+            0.011084395879415454,
+            0.012333775130040525,
+            -0.006274276411208424,
+            -0.03174021221926515,
+            0.16405335755334516,
+            -0.017957425242322758,
+            0.0004219567190683615,
+            7.3846887084299055,
+            7.548450631450947,
+            2.595978151998736,
+            -0.040646611341632055,
+            -0.09080221300138314,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.31839983646953207,
+            -0.34308509566406376,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "19": {
+            "submitted": true,
+            "players": [
+              {
+                "athlete": "4432573",
+                "name": "Banchero, Paolo",
+                "status": "Out"
+              },
+              {
+                "athlete": "4397204",
+                "name": "Castleton, Colin",
+                "status": "Out"
+              },
+              {
+                "athlete": "4065654",
+                "name": "Isaac, Jonathan",
+                "status": "Out"
+              },
+              {
+                "athlete": "4593034",
+                "name": "Morales, Alex",
+                "status": "Out"
+              },
+              {
+                "athlete": null,
+                "name": "Nelson, Izaiyah",
+                "status": "Out"
+              },
+              {
+                "athlete": "5214637",
+                "name": "Penda, Noah",
+                "status": "Out"
+              }
+            ]
+          },
+          "5": {
+            "submitted": false,
+            "players": []
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "2f1fa6f971b784065d5ec2914cc280bdbb4d6b334160666b410352f18ed5d6a8",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "5",
+        "away_id": "19",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "dd1221563dcaa2bc1a7e5d1b43ea6c1da2d58489b087c9893ff7ac5f34aef217"
+      },
+      {
+        "game_id": "401937099",
+        "start": "2026-12-06T23:00Z",
+        "home": "New York Knicks",
+        "away": "Washington Wizards",
+        "home_rating": 1552.5073676328775,
+        "away_rating": 1299.3756709399302,
+        "home_probability": 0.7537039689383134,
+        "away_probability": 0.24629603106168663,
+        "home_context": {
+          "rest": 3,
+          "travel": 1178.055344144694,
+          "timezone_change": 1.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 2,
+          "travel": 1756.8373422039308,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.3840139537669182,
+        "away_sos": 0.5242690280733758,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.8066660990371662,
+        "base_away_probability": 0.19333390096283376,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.8066660990371662,
+            "away_probability": 0.19333390096283376,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.7537039689383134,
+            "away_probability": 0.24629603106168663,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.78396254442152,
+            "away_probability": 0.21603745557847998,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "not_submitted",
+          "away": "submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            1.428491075926738,
+            -0.33279106963126687,
+            -0.3614907046932712,
+            0.0,
+            0.0,
+            -0.060969887093151674,
+            -0.05967228624347907,
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            -6.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "boosted": [
+            1.428491075926738,
+            1,
+            0.0,
+            -1,
+            -0.5787819980592369,
+            1.0,
+            1.0,
+            3,
+            2,
+            8.34326681929022,
+            -2.4939229621563284,
+            11.916759558584388,
+            0.04876078620317115,
+            14.311349291450174,
+            1.5207471260543985,
+            11.916759558584388,
+            0.013789050602651343,
+            0.007851844849152356,
+            0.03779891465239907,
+            0.037365676422152716,
+            0.4089594899874922,
+            -0.004044114193495554,
+            0.006383220848154542,
+            -0.256055284320027,
+            -12.133867314193111,
+            -3.2583722426503385,
+            -0.10398878452750904,
+            0.27083333333333326,
+            0.31717380092831354,
+            0.0,
+            0.0,
+            0.0,
+            -0.33279106963126687,
+            -0.3614907046932712,
+            0.0,
+            0.0,
+            -0.060969887093151674,
+            -0.05967228624347907,
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            -6.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "27": {
+            "submitted": true,
+            "players": [
+              {
+                "athlete": "4278129",
+                "name": "Ayton, Deandre",
+                "status": "Questionable"
+              },
+              {
+                "athlete": "4432187",
+                "name": "Beekman, Reece",
+                "status": "Out"
+              },
+              {
+                "athlete": "4432907",
+                "name": "Champagnie, Justin",
+                "status": "Out"
+              },
+              {
+                "athlete": "5105841",
+                "name": "Okpara, Felix",
+                "status": "Out"
+              },
+              {
+                "athlete": "4997537",
+                "name": "Vukcevic, Tristan",
+                "status": "Out"
+              },
+              {
+                "athlete": "4606840",
+                "name": "Watkins, Jamir",
+                "status": "Out"
+              }
+            ]
+          },
+          "18": {
+            "submitted": false,
+            "players": []
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "4f8c0703cf27f3cea9ede78e4ac3f1062520f0401d427aa5d57c8098246771d6",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "18",
+        "away_id": "27",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "3ab6c4fd5330ba7906eb5d8fd2b5c9cfc726523d91b38d9b3ab1367bdbbe117d"
+      },
+      {
+        "game_id": "401937100",
+        "start": "2026-12-07T00:00Z",
+        "home": "Minnesota Timberwolves",
+        "away": "LA Clippers",
+        "home_rating": 1668.889816566112,
+        "away_rating": 1400.6318010382595,
+        "home_probability": 0.7579804291003464,
+        "away_probability": 0.24201957089965365,
+        "home_context": {
+          "rest": 3,
+          "travel": 2462.77874036847,
+          "timezone_change": 2.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 3,
+          "travel": 2462.77874036847,
+          "timezone_change": 2.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.3480009443052921,
+        "away_sos": 0.6402020422341783,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.806478256435353,
+        "base_away_probability": 0.19352174356464702,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.806478256435353,
+            "away_probability": 0.19352174356464702,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.7579804291003464,
+            "away_probability": 0.24201957089965365,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.7879053043029738,
+            "away_probability": 0.21209469569702621,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "not_submitted",
+          "away": "not_submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            1.4272870607993315,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boosted": [
+            1.4272870607993315,
+            0,
+            0.0,
+            0,
+            0.0,
+            0.0,
+            0.0,
+            3,
+            3,
+            12.098239429701874,
+            3.8354177228934674,
+            10.643804346034612,
+            4.789413276948558,
+            7.394812988498213,
+            3.526799811084885,
+            10.643804346034612,
+            0.021615655013944912,
+            0.009625906308994847,
+            0.027387854515989685,
+            0.016654086560787706,
+            -0.017151133926347484,
+            -0.0008127318729201916,
+            -0.0029223518314888536,
+            5.280619594573565,
+            -5.51731168932686,
+            2.2876321494128575,
+            0.17716113416320878,
+            0.09583333333333333,
+            -0.30627099664053753,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "12": {
+            "submitted": false,
+            "players": []
+          },
+          "16": {
+            "submitted": false,
+            "players": []
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "2ceaccffc10d6bfdb5a7521b5e8d8c8dda439b92835e063ba3a8e084e067ab24",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "16",
+        "away_id": "12",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "4f04a7483cdc13294799735dd585597e0c0a93a0bac60b83b9f8b2fc2f6dfeda"
+      },
+      {
+        "game_id": "401937101",
+        "start": "2026-12-07T00:00Z",
+        "home": "Oklahoma City Thunder",
+        "away": "Los Angeles Lakers",
+        "home_rating": 1532.208289235792,
+        "away_rating": 1637.7054525574222,
+        "home_probability": 0.41638382687483483,
+        "away_probability": 0.5836161731251652,
+        "home_context": {
+          "rest": 3,
+          "travel": 0.0,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 3,
+          "travel": 927.0685757426884,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.6465195662922936,
+        "away_sos": 0.4924392373107788,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.4270167716277306,
+        "base_away_probability": 0.5729832283722693,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.4270167716277306,
+            "away_probability": 0.5729832283722693,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.41638382687483483,
+            "away_probability": 0.5836161731251652,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.5670028470087725,
+            "away_probability": 0.43299715299122754,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "not_submitted",
+          "away": "not_submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            -0.2940331561559749,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boosted": [
+            -0.2940331561559749,
+            0,
+            0.0,
+            0,
+            -0.9270685757426884,
+            0.0,
+            0.0,
+            3,
+            3,
+            -4.52615324514863,
+            -5.53329390475166,
+            -2.4100564946298606,
+            -3.365756441662723,
+            0.8085212680953209,
+            -1.1417909265781003,
+            -2.4100564946298606,
+            -0.01591988196778349,
+            -0.024897627631676134,
+            -0.027660576707926987,
+            0.02797273050140192,
+            0.5950111370838149,
+            -0.03075478750367555,
+            -0.017721322415359606,
+            -1.1391718039343175,
+            1.1389727104966596,
+            0.3709761605704216,
+            0.000696554338327604,
+            0.25224895397489544,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "13": {
+            "submitted": false,
+            "players": []
+          },
+          "25": {
+            "submitted": false,
+            "players": []
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "b20698d4b660205f8371b6d83a0f574edf343a198ce3737eb9c8bf2bef10f98e",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "25",
+        "away_id": "13",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "975e70a2cf30d9742bab675ada721521f05e8b4ecec50bb5e19de5be3bf9c963"
+      },
+      {
+        "game_id": "401937102",
+        "start": "2026-12-07T02:00Z",
+        "home": "Denver Nuggets",
+        "away": "Sacramento Kings",
+        "home_rating": 1553.0237970603655,
+        "away_rating": 1226.898992953332,
+        "home_probability": 0.7836853852367394,
+        "away_probability": 0.21631461476326064,
+        "home_context": {
+          "rest": 3,
+          "travel": 2534.031381853697,
+          "timezone_change": -2.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 3,
+          "travel": 942.6709199664164,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.28281361150926365,
+        "away_sos": 0.5316938701395223,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.8315638323812049,
+        "base_away_probability": 0.1684361676187951,
+        "probability_models": {
+          "base": {
+            "home_probability": 0.8315638323812049,
+            "away_probability": 0.1684361676187951,
+            "model_version": "1.0.0/base",
+            "status": "carryover_elo"
+          },
+          "injury": {
+            "home_probability": 0.7836853852367394,
+            "away_probability": 0.21631461476326064,
+            "model_version": "1.0.0/injury",
+            "status": "partial_or_unsubmitted"
+          },
+          "boosted": {
+            "home_probability": 0.7797971435026559,
+            "away_probability": 0.22020285649734406,
+            "model_version": "1.0.0/boosted",
+            "status": "partial_or_unsubmitted"
+          }
+        },
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "not_submitted",
+          "away": "not_submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+          "published_at": "2026-12-05T16:45:00-05:00",
+          "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
+        },
+        "forecast_features": {
+          "injury": [
+            1.5967512126018673,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boosted": [
+            1.5967512126018673,
+            0,
+            0.0,
+            0,
+            1.5913604618872805,
+            -2.0,
+            2.0,
+            3,
+            3,
+            9.236860137782278,
+            -1.720892783273725,
+            11.797900995918996,
+            0.9492058717901637,
+            12.796766111765063,
+            2.5276084989657908,
+            11.797900995918996,
+            0.030225819076511895,
+            0.039056199564510785,
+            -0.031445096504272546,
+            0.008437112523565049,
+            0.8746776525399749,
+            -0.018231948980523466,
+            -0.00024284641821648023,
+            9.833413775401311,
+            -2.1423552394972205,
+            1.492707150334823,
+            0.5608471074380166,
+            0.17083333333333328,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "injury_report": {
+          "23": {
+            "submitted": false,
+            "players": []
+          },
+          "7": {
+            "submitted": false,
+            "players": []
+          }
+        },
+        "issued_at": "2026-12-05T21:55:07.233500+00:00",
+        "forecast_cutoff": "2026-12-05T21:55:07.233500+00:00",
+        "kind": "issued_live",
+        "forecast_policy_version": "after-game-v3",
+        "input_signature": "ebf38dce25f1a4f89ae94443e9c5053d235f07342c9850ec540224d2eef2a453",
+        "parameter_hash": "b78887a49545129b5610c04bce18b11edfb8fbbb2eedff81e9aae499cccea9ec",
+        "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
+        "home_id": "7",
+        "away_id": "23",
+        "scheduled_context_projected": false,
+        "eligible_for_evaluation": true,
+        "forecast_id": "d97f80fb26033089e943eea5cbd4a7d8c282d4bea693fb493c4e2d34501fa193"
       }
     ],
     "parameter_registry": {
@@ -728195,588 +729803,588 @@
     "latest_sources": [
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:51.192242+00:00",
-        "sha256": "061ecb3e8817c239eec67c93c95c7704f588266f90a4a7e51a6ad2ec3a56822f"
+        "retrieved_at": "2026-12-05T21:54:37.990659+00:00",
+        "sha256": "358451da7dbbfa594246083808691d31c41fabd456160ab0f9a4f1347f164632"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261128&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:51.538960+00:00",
-        "sha256": "6728254b0c2967e5b84ae65880a45f6ccecfcc65bc37252c6c5e130323f91d3a"
+        "retrieved_at": "2026-12-05T21:54:38.346171+00:00",
+        "sha256": "ecee422adbddc1df7931913fa3b4da7bb8757a2876bc0ae975815fd52a981172"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:51.888661+00:00",
-        "sha256": "bc44bf86400d7ebaa3c7b1bc79b399c98cb1117c01ea92ea31278e1ce7b1fd76"
+        "retrieved_at": "2026-12-05T21:54:38.793108+00:00",
+        "sha256": "cb2a548b93ea3cf631872b69a19051e75daf2c3e6c7093bb6a3daa791d3c6fce"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:52.358217+00:00",
-        "sha256": "0667d68d398fdad24aef9300b39c534e4ea6978bbec0e652f0d6eda75547d4af"
+        "retrieved_at": "2026-12-05T21:54:39.206581+00:00",
+        "sha256": "ddb22483ebbf185040f65751acd5877bcab023a1c55c40420df46d6488d89f68"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:52.702056+00:00",
-        "sha256": "e4b6be9731c423d760012ed47db7c8b6c86ccecb961f5b8af9e829934d623be5"
+        "retrieved_at": "2026-12-05T21:54:39.977693+00:00",
+        "sha256": "bd6454df678189eb351d35977b515d84a62de2c173a809a75e3ea2ddfb85645c"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:53.063507+00:00",
-        "sha256": "295607149273d5d1a3cebd2ee34cc0bd752ffb4e90fafa67d91f67be528f4b7e"
+        "retrieved_at": "2026-12-05T21:54:40.363484+00:00",
+        "sha256": "25bd4b651db77ca58adc1a6ac05607a6bd88d7260d0e89696230c2d5fe00d43f"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:53.422395+00:00",
+        "retrieved_at": "2026-12-05T21:54:40.799534+00:00",
         "sha256": "7954f20da5f2354251f37faf2aa4a41d3341dbd3243b9123f31940d7d23fa3ec"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:53.762944+00:00",
-        "sha256": "1b2b7382b2364414ef54829786ac4a7778f47f806aa1cffaf92933909507bd73"
+        "retrieved_at": "2026-12-05T21:54:41.156633+00:00",
+        "sha256": "478380214990b47865c8b91f732d2a79f6508f92c13cb68472df7c1266c956fa"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:54.109784+00:00",
-        "sha256": "7eaf9b6b5161d80d45f08a701b6c9942ca6517ddcc14a3d9b1c39f0df0e564fc"
+        "retrieved_at": "2026-12-05T21:54:41.609929+00:00",
+        "sha256": "7433e0468a28c34b5afb3b6502a97e0c262eac6550f88243cacd0b3475bd57a1"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:54.459620+00:00",
-        "sha256": "2b142aecb89de49acaf4087df6ba7e8d1589a6ea692a46c25e5ffd0d3cb8d375"
+        "retrieved_at": "2026-12-05T21:54:41.957740+00:00",
+        "sha256": "50e899d3a6ad32a5edb8929287b951376c889f67d37c52931a39699e9de91194"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261208&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:54.811335+00:00",
+        "retrieved_at": "2026-12-05T21:54:42.296341+00:00",
         "sha256": "bc3ef65823ca56a179e27aac01154e00c536ed1546da75cad3d6b4f81e0e6528"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:55.157280+00:00",
-        "sha256": "120af6205812cd6ed10d68b8fcc63fa53d5a79ac864e9ad20ec32c030e854e8a"
+        "retrieved_at": "2026-12-05T21:54:42.637873+00:00",
+        "sha256": "45a2986c76f040b17b2a3acc1c3a78f96076dfaf3ac9b7e22a77d7ede09e3db4"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:55.535185+00:00",
+        "retrieved_at": "2026-12-05T21:54:42.972576+00:00",
         "sha256": "0f25da9ad2c88ea67235588b00b54efb44a22de87fff867fb2f1c0494177f619"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212&limit=1000",
-        "retrieved_at": "2026-12-05T13:22:55.881506+00:00",
-        "sha256": "4ef1c1ec742e08266463ffa18c99af2700947c04c15eb2707ed958cce3920d34"
+        "retrieved_at": "2026-12-05T21:54:43.335121+00:00",
+        "sha256": "21c5d0f96da485ffc90ca98ff2158c1c4dd2936a1f60bfe9061b43bb087c123f"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
-        "retrieved_at": "2026-12-05T13:22:56.221561+00:00",
-        "sha256": "0b5aa983db5ee6c331219ffd44764b791211522e6e286ee99da4cbcadcd43948"
+        "retrieved_at": "2026-12-05T21:54:43.781776+00:00",
+        "sha256": "7a492104887e04e0c37b47bb7f0c554c9f932e5f552f550589a4892a73a3aacb"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
-        "retrieved_at": "2026-12-05T13:22:56.640549+00:00",
-        "sha256": "05b0263d1fc381798007bff2d44916715ba2219d3642b3a128fcaeb48678c659"
+        "retrieved_at": "2026-12-05T21:54:44.252424+00:00",
+        "sha256": "d5136b6201a2d4a54e5744598dfedca679f2a4d663e22aa3e4e2386620e5939c"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910046",
-        "retrieved_at": "2026-12-05T13:22:57.027677+00:00",
-        "sha256": "254153050e2fafd8a2b1919397660f5f9b3a0b921116fc5ea9a2a7396eb467aa"
+        "retrieved_at": "2026-12-05T21:54:44.624356+00:00",
+        "sha256": "3ae224e40a8d300f0e253d9de6afe7c9bcc49678a3eb24698a9a9e43e51951ad"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910047",
-        "retrieved_at": "2026-12-05T13:22:58.282664+00:00",
-        "sha256": "ed49f54a20ae7c51a61be80cd8356d14ea250eebbdc0b41985952c7afb7f0c18"
+        "retrieved_at": "2026-12-05T21:54:45.052408+00:00",
+        "sha256": "06bc3d10be139597f59b9114f6a4c7a841e57b5f53fc069ca69040947f7bf3fb"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910048",
-        "retrieved_at": "2026-12-05T13:22:58.678750+00:00",
-        "sha256": "c49f69ba1de79d8492f635752d38552cbb1446f7d321c3dcf847ad42aeaf4b22"
+        "retrieved_at": "2026-12-05T21:54:45.435301+00:00",
+        "sha256": "46d1955e308bbf8007dfbc5932966bf6eb3c9ed99978aa17208180881fd21f58"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910049",
-        "retrieved_at": "2026-12-05T13:22:59.071366+00:00",
-        "sha256": "fe490a07acce2b73d98ef98a976a81bfd552f6cb0440f612a9cfb5abd2f59e89"
+        "retrieved_at": "2026-12-05T21:54:45.803081+00:00",
+        "sha256": "13619385b4a32a1919ddfd6fa49962221cb63e1395c3043b8021a38d6425d57a"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910050",
-        "retrieved_at": "2026-12-05T13:22:59.579608+00:00",
-        "sha256": "742896387b2b6cd077b8e74f3b890caf04c7092d9ca25d089382032cf0ea9604"
+        "retrieved_at": "2026-12-05T21:54:46.298498+00:00",
+        "sha256": "5530315a326e8f1e86e11dc24fd60fdae3092d34bb9a456a1e0474f8cb72c5fc"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910051",
-        "retrieved_at": "2026-12-05T13:22:59.970398+00:00",
-        "sha256": "9bec5b6a0a2209e72d5b7203956d1bdf36ba9262ff14e39eb0afaf31b1e98219"
+        "retrieved_at": "2026-12-05T21:54:46.770060+00:00",
+        "sha256": "8070c9760ef0a5e4973de87afa9e23c438d98ed4c87ff5a8392304c8d05996b1"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910052",
-        "retrieved_at": "2026-12-05T13:23:00.336019+00:00",
-        "sha256": "83ef7db45871378c4cf3106f9db7deee9aeb81edfe72c7607d1727e56d2c31ac"
+        "retrieved_at": "2026-12-05T21:54:47.144319+00:00",
+        "sha256": "cc57b2f034796af8eb672810179e06e180e030ef0f1e69672abaef4e1e95a3fc"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910053",
-        "retrieved_at": "2026-12-05T13:23:00.809509+00:00",
-        "sha256": "1deee72b0b1f79839bf10e722a726bc3ca54b4fe960c4aeef09f8889fac816ac"
+        "retrieved_at": "2026-12-05T21:54:47.511101+00:00",
+        "sha256": "6f4cb45cd7a3457ff60ece1b59cee7dee1a7857d4cd31387f0ffe2df15edf1c3"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910054",
-        "retrieved_at": "2026-12-05T13:23:01.188420+00:00",
-        "sha256": "c4593eb564d33a60290457efcc8fdee1c87510f31e03719cffb0eef6d4a21090"
+        "retrieved_at": "2026-12-05T21:54:47.881299+00:00",
+        "sha256": "a7c4c36ded721c715eb7190794cfc7306a731547c56ac3dd293f90da38ea883b"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910055",
-        "retrieved_at": "2026-12-05T13:23:01.576413+00:00",
-        "sha256": "28eaf6d2e489fa511afd30724e6c48d97b880476be8a40335f316930adbb1739"
+        "retrieved_at": "2026-12-05T21:54:48.255441+00:00",
+        "sha256": "d0af18d51a77b3f33e2a21f0e55bfb455eff9cdde9ca655a99d365e33d9be4ca"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910056",
-        "retrieved_at": "2026-12-05T13:23:01.956198+00:00",
-        "sha256": "0a3a1efb57801837f21937490c27181d7f59734f239f1461dfd45626efd4ba8b"
+        "retrieved_at": "2026-12-05T21:54:48.630579+00:00",
+        "sha256": "2100e675b319fdbf0b6e299b17c3cfb76c50ecc5dfe074a312daf8f6e18e1e18"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910057",
-        "retrieved_at": "2026-12-05T13:23:02.327558+00:00",
-        "sha256": "1e16d6b72c13f96835d96880bcf0fb93b1abf6658e1f79a82498d093a6d84f5f"
+        "retrieved_at": "2026-12-05T21:54:49.060860+00:00",
+        "sha256": "2cfebf093b53456cf6399bbaa65a62c9c6ab708218aee43400ca23b6a56fe8f9"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910058",
-        "retrieved_at": "2026-12-05T13:23:02.712740+00:00",
-        "sha256": "ba60e2f915a1c799fbd31125a9a7acfcfaaa30795995903205c72be26da6dbc7"
+        "retrieved_at": "2026-12-05T21:54:49.635071+00:00",
+        "sha256": "0b6d5e80f5a3db6bba5542b4e1fe49334c5553ac535a0aa630e787a306cc8257"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910059",
-        "retrieved_at": "2026-12-05T13:23:03.095088+00:00",
-        "sha256": "02777d78f50856ea1e848061d00c0f77854fd7f5ba36ff6c3ac29de89bc69cad"
+        "retrieved_at": "2026-12-05T21:54:50.021812+00:00",
+        "sha256": "a12c00cfba0370060459739ed4b72108e2988d37ef7878c02eb6d8aa2be0f5a5"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910060",
-        "retrieved_at": "2026-12-05T13:23:03.498358+00:00",
-        "sha256": "c89d6c4f0b6ed9173857b37c738ba1147f6fc984fb04d21b83535e485cd006e4"
+        "retrieved_at": "2026-12-05T21:54:50.395697+00:00",
+        "sha256": "ea12bf023c5e8a82bac84738a1d74f3190079037c8b8b5d91500af93535ec741"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910061",
-        "retrieved_at": "2026-12-05T13:23:03.873064+00:00",
-        "sha256": "bea4ae41d82619d0dd9b57ed54606c929c77febb65fd6391717f7200bcd2b97e"
+        "retrieved_at": "2026-12-05T21:54:50.766472+00:00",
+        "sha256": "9b966fc77a29b381a5f4295a14ec254807385b29261151a3d08af065aff60e78"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910062",
-        "retrieved_at": "2026-12-05T13:23:04.244936+00:00",
-        "sha256": "663b8f83daf2e1547ebc0e73b698dff42a806902b36d21621526ac7439316b26"
+        "retrieved_at": "2026-12-05T21:54:51.244000+00:00",
+        "sha256": "10c99e5d09c4becb207b03bae2b84099a407823feebeb07e87f513631b4d7453"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910063",
-        "retrieved_at": "2026-12-05T13:23:04.673705+00:00",
-        "sha256": "2695e44eb68456c0a3806ae34ce8f80d3667ecee0e28dbcca13c5ed5b5b800eb"
+        "retrieved_at": "2026-12-05T21:54:51.628406+00:00",
+        "sha256": "aa0427d9dc9d63805efee3d6ba5d41d90f6956f4d13e36195c339372c4fa1745"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910064",
-        "retrieved_at": "2026-12-05T13:23:05.058416+00:00",
-        "sha256": "ab733a8f65b3aae30642bcd0dd950b859eae8d5268e20b7d42b8321f3986b9b4"
+        "retrieved_at": "2026-12-05T21:54:51.993260+00:00",
+        "sha256": "b3f4089daa592839fd00eb2cdd53bda121d88ab2cb9374688710e75d79dd383e"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910065",
-        "retrieved_at": "2026-12-05T13:23:05.442865+00:00",
-        "sha256": "72c180c1ec1d75037f39a2e659cc2a4fd6be50fb8037b66935a81a900f49f650"
+        "retrieved_at": "2026-12-05T21:54:52.373952+00:00",
+        "sha256": "d2e21e4138b3653eb0ab699808bf926e735008b4e5d90537cba907eba2337971"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910066",
-        "retrieved_at": "2026-12-05T13:23:05.802459+00:00",
-        "sha256": "4f145af62345f9381075db651740e0a84d6adda1ae7ea3e8448d515d804672d7"
+        "retrieved_at": "2026-12-05T21:54:52.810751+00:00",
+        "sha256": "3e10953081eed6cd5007fd8421c3a1b019797a375132eae95246214ed1bd2cd7"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910067",
-        "retrieved_at": "2026-12-05T13:23:06.178420+00:00",
-        "sha256": "651dcc75bff06c7582eb2dc6668794729123bf62a5d91e5a03d1d55afd2fa115"
+        "retrieved_at": "2026-12-05T21:54:53.185018+00:00",
+        "sha256": "3534a9aaea28d97c03a13bce8c3f1cc491fad50140a5d177db1fb0e55456301c"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910068",
-        "retrieved_at": "2026-12-05T13:23:06.562492+00:00",
-        "sha256": "9d7d018621c81935b8d64095e218191e65d90a4ac082606d886952aec42faebc"
+        "retrieved_at": "2026-12-05T21:54:53.655392+00:00",
+        "sha256": "f6c6f5cac583ee06ec01366e050a00dd4bfe39507c44e2618c192f745de739f4"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910069",
-        "retrieved_at": "2026-12-05T13:23:06.961618+00:00",
-        "sha256": "2480036a5d736837c2825848ef20ef4a65386665338320a9f1e366a65eee0bc2"
+        "retrieved_at": "2026-12-05T21:54:54.038954+00:00",
+        "sha256": "eba142e2115c0e33e0f608bdd9e307599a6aa13dbc87604d28dd612d93f80dc8"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910070",
-        "retrieved_at": "2026-12-05T13:23:07.350962+00:00",
-        "sha256": "8ad6deba47d07db3be17eb418ff9cde70d0252c4dc928e8e56cd36135be232b0"
+        "retrieved_at": "2026-12-05T21:54:54.570678+00:00",
+        "sha256": "5752eb26d6823016ed2ab885bc354d9c84e2ccc7f9026e9420c279182a7ebb2a"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910071",
-        "retrieved_at": "2026-12-05T13:23:07.714877+00:00",
-        "sha256": "9d38362c8c4f55b5bee51f913d750cc420ca09c1bab8d9d4472aac582f044ea9"
+        "retrieved_at": "2026-12-05T21:54:54.995323+00:00",
+        "sha256": "ca979d5cf5ba91b970d21fad15bdee2fd69d28b15dfa7c75a1359caa56ab270d"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910072",
-        "retrieved_at": "2026-12-05T13:23:08.131834+00:00",
-        "sha256": "f76c4e4665bd04318cb4bd562b1b6df9bd8b6f4d9fcd36225ab9a9f8013eb580"
+        "retrieved_at": "2026-12-05T21:54:55.375092+00:00",
+        "sha256": "aad72e55795f6f6ca80f621879b2d1f72db8e02a52792d534f4a4919294fd48f"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910073",
-        "retrieved_at": "2026-12-05T13:23:08.505130+00:00",
-        "sha256": "eb1aa7e5c016e89aa4825c5db63e857958091d3e033a29bc90346fdc2b891d2e"
+        "retrieved_at": "2026-12-05T21:54:55.784634+00:00",
+        "sha256": "5f0cf39122ad9942990dc4d5a8c51cad54c0d88f1b6ba31ddb42dc113ec3e68d"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910074",
-        "retrieved_at": "2026-12-05T13:23:08.922461+00:00",
-        "sha256": "d1db41b5f3962ffa36b836c000d554a49fad8ff92b8525253ce66bb88c0b4af4"
+        "retrieved_at": "2026-12-05T21:54:56.235735+00:00",
+        "sha256": "c5a4ad0f59986dfe1368a0d28b1121ecb664948e6183dffeefcb6a750ed9e6af"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910075",
-        "retrieved_at": "2026-12-05T13:23:09.387426+00:00",
-        "sha256": "cc2dde2c071d32c0ca49c2b3ac0a32c314a19b0053de35e76ce0bbd8064e6cb6"
+        "retrieved_at": "2026-12-05T21:54:56.690406+00:00",
+        "sha256": "f1734677369e0c756e1b91763e4afa8ded1828040ce022f99db8eaf67fb2f056"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910076",
-        "retrieved_at": "2026-12-05T13:23:09.767197+00:00",
-        "sha256": "aee41b0b81194b41d7d3e9c46774e69070afffb3cc94849151c4f1f99b3b0e0d"
+        "retrieved_at": "2026-12-05T21:54:57.083828+00:00",
+        "sha256": "f728a35975f3c9a942559c068c3fa8d879d09246266bef94a6f535fd5a4e0d3d"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910077",
-        "retrieved_at": "2026-12-05T13:23:10.137490+00:00",
-        "sha256": "b172f6ec11f65a2fc4fc15e4af08038fdfe6f5fed79db78821ffb807b638fdac"
+        "retrieved_at": "2026-12-05T21:54:57.632007+00:00",
+        "sha256": "66e214985386929432c5a8811522152ce7769c1d7556d6e03d1ec07f40823219"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910078",
-        "retrieved_at": "2026-12-05T13:23:10.538314+00:00",
-        "sha256": "f5f79a0a28c02ec8aa9bbde0f532022e9670d9afd6c45a8240034994bf409ddf"
+        "retrieved_at": "2026-12-05T21:54:58.006924+00:00",
+        "sha256": "021c9fd15c347bcad3f74485a7007d9adc5a045e685ddb877803448845204528"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910079",
-        "retrieved_at": "2026-12-05T13:23:10.926777+00:00",
-        "sha256": "2004c211128e1ad6dc38f6d0900c7f4d6fb4478df8e25af868b2d59f738e51d6"
+        "retrieved_at": "2026-12-05T21:54:58.407671+00:00",
+        "sha256": "d6cb799b7a669df6fba3660357fbea22a2ba849e8adb369dcf930b65216f34d9"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910080",
-        "retrieved_at": "2026-12-05T13:23:11.304700+00:00",
-        "sha256": "9fdb843ba5790fac72116f53b33fef8fcf9567bb86dde6e550ad926be40e8be0"
+        "retrieved_at": "2026-12-05T21:54:58.811175+00:00",
+        "sha256": "4f3aef20722ba11ced1801346eb071472766085c6e7a31b5065151bdc2504d18"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910081",
-        "retrieved_at": "2026-12-05T13:23:11.661642+00:00",
-        "sha256": "d2a18525ef181c3fb7139c03af1c38f3a641201b9cbb87544f502acf5588020a"
+        "retrieved_at": "2026-12-05T21:54:59.198715+00:00",
+        "sha256": "23bc224607e05404c736d6cea7f7c89dfaa0c499cd57439078185e025ffe2dbc"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910082",
-        "retrieved_at": "2026-12-05T13:23:12.072843+00:00",
-        "sha256": "cdcd1511c4d26015a9a3f889489a8a11a3510c9dbd176912ce0489378593a8d2"
+        "retrieved_at": "2026-12-05T21:54:59.616844+00:00",
+        "sha256": "313815111f83d81583f4888d88c6f0e151b2678e113b53014d67b3f82d9b52df"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910083",
-        "retrieved_at": "2026-12-05T13:23:12.436628+00:00",
-        "sha256": "8ee4347107a181f8898a0fd9e105d56465ee022ae365eb0806eb8609a5b2446a"
+        "retrieved_at": "2026-12-05T21:55:00.048706+00:00",
+        "sha256": "0c83852660d0d37fe802da987297548c5d24ebb1cb13a0f3d2fe49b53ad1bc4c"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910084",
-        "retrieved_at": "2026-12-05T13:23:12.801433+00:00",
-        "sha256": "976e0d54519b015b7d67dac547269e454980424f8248d4083483a4dee4ac19f0"
+        "retrieved_at": "2026-12-05T21:55:00.425195+00:00",
+        "sha256": "43b978387ac8627e71d22fb59fb3a414ad8d71f6d9ee66a73b0363c2e963217f"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910085",
-        "retrieved_at": "2026-12-05T13:23:13.215904+00:00",
-        "sha256": "5b23623ddd68c71bf1fa2a06b1262da5d1315de882c1d72f18692b7f0efde4fb"
+        "retrieved_at": "2026-12-05T21:55:00.808850+00:00",
+        "sha256": "460255342a49474259f1e05ed75dc6852f0fdbc02c50f75906f8d58ff12595d7"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086",
-        "retrieved_at": "2026-12-05T13:23:13.570449+00:00",
-        "sha256": "631c15c5ffb26264df8774390a17d13e3ee917a19550bbefda910f71b748fdd7"
+        "retrieved_at": "2026-12-05T21:55:01.227664+00:00",
+        "sha256": "bcfaaba0d6ca42b82b230d355efa0ad8f95c2aeaab1e7eb5859115a8e59dbcb4"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087",
-        "retrieved_at": "2026-12-05T13:23:13.935534+00:00",
-        "sha256": "1f6f7c51d8a882b3de40afea82bc53604faf273748bf5f81015428ec016e6cc7"
+        "retrieved_at": "2026-12-05T21:55:01.618025+00:00",
+        "sha256": "bed2bc454fcd52fa8418066be5a09f10685ffac05148a50ae218799bcdf88d16"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910088",
-        "retrieved_at": "2026-12-05T13:23:14.305253+00:00",
-        "sha256": "b16e6f15083c536e5d0765542175337d99a3db202f88a7b80b209aa19bfc2c42"
+        "retrieved_at": "2026-12-05T21:55:02.147619+00:00",
+        "sha256": "b51d2099e9f22f13df73911e74c265c9e3a57deb3dbabdb0e2e649a709155a0a"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910089",
-        "retrieved_at": "2026-12-05T13:23:14.696328+00:00",
-        "sha256": "d918ce1f906dc75ca4502f856c4f3e5c390b3b046052e128343d2742b9334cb1"
+        "retrieved_at": "2026-12-05T21:55:02.716040+00:00",
+        "sha256": "56986c6a5559821230afc9bc4fc64f11bd3f084b47ce0a097e01149388678776"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909090",
-        "retrieved_at": "2026-12-05T13:23:15.146929+00:00",
-        "sha256": "8b2f22cca832767c25c6aa761ed232922f5dad60ec410b1031b261ee82394728"
+        "retrieved_at": "2026-12-05T21:55:03.169504+00:00",
+        "sha256": "115f62fd13a060999bd498a5014e12a976c5fa3f7cd0162cf6615eec186e91da"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909095",
-        "retrieved_at": "2026-12-05T13:23:15.668285+00:00",
-        "sha256": "343ab44acc93fb8d2682ecaf0cc13a2c81422c028dd24e7a070523dc9701f86d"
+        "retrieved_at": "2026-12-05T21:55:03.608180+00:00",
+        "sha256": "ff47c6ff76ee3072112e295ca9c39b14564d54a111886e8b7055f6e248d65c89"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909872",
-        "retrieved_at": "2026-12-05T13:23:16.043059+00:00",
-        "sha256": "8e105dd9f47d7726a249078dca4075605f29f9a82132006acb4b70b4c78c1d3f"
+        "retrieved_at": "2026-12-05T21:55:03.993385+00:00",
+        "sha256": "2cf0e41d159554701bb7a6693384dd2f5e98c3e1714fe46940dd17a111aca499"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909285",
-        "retrieved_at": "2026-12-05T13:23:16.444506+00:00",
-        "sha256": "033404f7239a2650aeb3c04c8a38589a61a505c80d583ecca73cc82d74411202"
+        "retrieved_at": "2026-12-05T21:55:04.406366+00:00",
+        "sha256": "24bb0435b9c6a13d051618af050b641ecc66ecc0ceca8a410af19e1e01c991c3"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909914",
-        "retrieved_at": "2026-12-05T13:23:16.820808+00:00",
-        "sha256": "48e0cace65ef660f149dd53db15a6d5bc2d32bcbac113889659a9e41415206c3"
+        "retrieved_at": "2026-12-05T21:55:04.804709+00:00",
+        "sha256": "37f4ff523d5d5108281ed24625fbf498887a9c128e693a9985614dcb8a26e596"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909917",
-        "retrieved_at": "2026-12-05T13:23:17.201888+00:00",
-        "sha256": "95e7392b72c5f6672980aaffc914d5e2aa8907642380ecfc206f5c5474210cb2"
+        "retrieved_at": "2026-12-05T21:55:05.185718+00:00",
+        "sha256": "55750684ff26b6c57a035817dfff41cea8ee0daed16cb468aab34ab8e0db3613"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909933",
-        "retrieved_at": "2026-12-05T13:23:17.648797+00:00",
-        "sha256": "d9efd5e86b4e380bb9e709b87a681e1d1bf85367631902416a41477d3d323f23"
+        "retrieved_at": "2026-12-05T21:55:05.588273+00:00",
+        "sha256": "49974006fb4826a1e51bb11af239e5374e3c7721ea6743a42eb09f671bc28208"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909290",
-        "retrieved_at": "2026-12-05T13:23:18.073741+00:00",
-        "sha256": "8f59c7348ca916c446e2581e50cc83e059eb2844113e262f8f2c469f31a0582d"
+        "retrieved_at": "2026-12-05T21:55:05.950667+00:00",
+        "sha256": "7028c3601cd5cfe01fab54c8b33f436dd645e8fb8cdcb219c5bc8b1a9ff796df"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910005",
-        "retrieved_at": "2026-12-05T13:23:18.531940+00:00",
-        "sha256": "57c676a1a6dd868ba6e15fb26a9edfd548fb20727f37ae2083010d159560f495"
+        "retrieved_at": "2026-12-05T21:55:06.344963+00:00",
+        "sha256": "1acf6eb241ba6711bca64e6e7149c1f793a1154baef732f9a1284971e0386e86"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909324",
-        "retrieved_at": "2026-12-05T13:23:19.212677+00:00",
-        "sha256": "0824037a80d1bfbdf45a30a17ca6db0375c9ba7c2d9fe4de88c4c87358b364ef"
+        "retrieved_at": "2026-12-05T21:55:06.746713+00:00",
+        "sha256": "6cd90c4f5c74c7451ac9aab502b0f16773e24a94e12959687a66fa55a68fdc92"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910046",
-        "retrieved_at": "2026-12-05T13:22:57.027677+00:00",
-        "sha256": "254153050e2fafd8a2b1919397660f5f9b3a0b921116fc5ea9a2a7396eb467aa"
+        "retrieved_at": "2026-12-05T21:54:44.624356+00:00",
+        "sha256": "3ae224e40a8d300f0e253d9de6afe7c9bcc49678a3eb24698a9a9e43e51951ad"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910047",
-        "retrieved_at": "2026-12-05T13:22:58.282664+00:00",
-        "sha256": "ed49f54a20ae7c51a61be80cd8356d14ea250eebbdc0b41985952c7afb7f0c18"
+        "retrieved_at": "2026-12-05T21:54:45.052408+00:00",
+        "sha256": "06bc3d10be139597f59b9114f6a4c7a841e57b5f53fc069ca69040947f7bf3fb"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910048",
-        "retrieved_at": "2026-12-05T13:22:58.678750+00:00",
-        "sha256": "c49f69ba1de79d8492f635752d38552cbb1446f7d321c3dcf847ad42aeaf4b22"
+        "retrieved_at": "2026-12-05T21:54:45.435301+00:00",
+        "sha256": "46d1955e308bbf8007dfbc5932966bf6eb3c9ed99978aa17208180881fd21f58"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910049",
-        "retrieved_at": "2026-12-05T13:22:59.071366+00:00",
-        "sha256": "fe490a07acce2b73d98ef98a976a81bfd552f6cb0440f612a9cfb5abd2f59e89"
+        "retrieved_at": "2026-12-05T21:54:45.803081+00:00",
+        "sha256": "13619385b4a32a1919ddfd6fa49962221cb63e1395c3043b8021a38d6425d57a"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910050",
-        "retrieved_at": "2026-12-05T13:22:59.579608+00:00",
-        "sha256": "742896387b2b6cd077b8e74f3b890caf04c7092d9ca25d089382032cf0ea9604"
+        "retrieved_at": "2026-12-05T21:54:46.298498+00:00",
+        "sha256": "5530315a326e8f1e86e11dc24fd60fdae3092d34bb9a456a1e0474f8cb72c5fc"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910051",
-        "retrieved_at": "2026-12-05T13:22:59.970398+00:00",
-        "sha256": "9bec5b6a0a2209e72d5b7203956d1bdf36ba9262ff14e39eb0afaf31b1e98219"
+        "retrieved_at": "2026-12-05T21:54:46.770060+00:00",
+        "sha256": "8070c9760ef0a5e4973de87afa9e23c438d98ed4c87ff5a8392304c8d05996b1"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910052",
-        "retrieved_at": "2026-12-05T13:23:00.336019+00:00",
-        "sha256": "83ef7db45871378c4cf3106f9db7deee9aeb81edfe72c7607d1727e56d2c31ac"
+        "retrieved_at": "2026-12-05T21:54:47.144319+00:00",
+        "sha256": "cc57b2f034796af8eb672810179e06e180e030ef0f1e69672abaef4e1e95a3fc"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910054",
-        "retrieved_at": "2026-12-05T13:23:01.188420+00:00",
-        "sha256": "c4593eb564d33a60290457efcc8fdee1c87510f31e03719cffb0eef6d4a21090"
+        "retrieved_at": "2026-12-05T21:54:47.881299+00:00",
+        "sha256": "a7c4c36ded721c715eb7190794cfc7306a731547c56ac3dd293f90da38ea883b"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910053",
-        "retrieved_at": "2026-12-05T13:23:00.809509+00:00",
-        "sha256": "1deee72b0b1f79839bf10e722a726bc3ca54b4fe960c4aeef09f8889fac816ac"
+        "retrieved_at": "2026-12-05T21:54:47.511101+00:00",
+        "sha256": "6f4cb45cd7a3457ff60ece1b59cee7dee1a7857d4cd31387f0ffe2df15edf1c3"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910055",
-        "retrieved_at": "2026-12-05T13:23:01.576413+00:00",
-        "sha256": "28eaf6d2e489fa511afd30724e6c48d97b880476be8a40335f316930adbb1739"
+        "retrieved_at": "2026-12-05T21:54:48.255441+00:00",
+        "sha256": "d0af18d51a77b3f33e2a21f0e55bfb455eff9cdde9ca655a99d365e33d9be4ca"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910056",
-        "retrieved_at": "2026-12-05T13:23:01.956198+00:00",
-        "sha256": "0a3a1efb57801837f21937490c27181d7f59734f239f1461dfd45626efd4ba8b"
+        "retrieved_at": "2026-12-05T21:54:48.630579+00:00",
+        "sha256": "2100e675b319fdbf0b6e299b17c3cfb76c50ecc5dfe074a312daf8f6e18e1e18"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910057",
-        "retrieved_at": "2026-12-05T13:23:02.327558+00:00",
-        "sha256": "1e16d6b72c13f96835d96880bcf0fb93b1abf6658e1f79a82498d093a6d84f5f"
+        "retrieved_at": "2026-12-05T21:54:49.060860+00:00",
+        "sha256": "2cfebf093b53456cf6399bbaa65a62c9c6ab708218aee43400ca23b6a56fe8f9"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910058",
-        "retrieved_at": "2026-12-05T13:23:02.712740+00:00",
-        "sha256": "ba60e2f915a1c799fbd31125a9a7acfcfaaa30795995903205c72be26da6dbc7"
+        "retrieved_at": "2026-12-05T21:54:49.635071+00:00",
+        "sha256": "0b6d5e80f5a3db6bba5542b4e1fe49334c5553ac535a0aa630e787a306cc8257"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910059",
-        "retrieved_at": "2026-12-05T13:23:03.095088+00:00",
-        "sha256": "02777d78f50856ea1e848061d00c0f77854fd7f5ba36ff6c3ac29de89bc69cad"
+        "retrieved_at": "2026-12-05T21:54:50.021812+00:00",
+        "sha256": "a12c00cfba0370060459739ed4b72108e2988d37ef7878c02eb6d8aa2be0f5a5"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910060",
-        "retrieved_at": "2026-12-05T13:23:03.498358+00:00",
-        "sha256": "c89d6c4f0b6ed9173857b37c738ba1147f6fc984fb04d21b83535e485cd006e4"
+        "retrieved_at": "2026-12-05T21:54:50.395697+00:00",
+        "sha256": "ea12bf023c5e8a82bac84738a1d74f3190079037c8b8b5d91500af93535ec741"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910061",
-        "retrieved_at": "2026-12-05T13:23:03.873064+00:00",
-        "sha256": "bea4ae41d82619d0dd9b57ed54606c929c77febb65fd6391717f7200bcd2b97e"
+        "retrieved_at": "2026-12-05T21:54:50.766472+00:00",
+        "sha256": "9b966fc77a29b381a5f4295a14ec254807385b29261151a3d08af065aff60e78"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910062",
-        "retrieved_at": "2026-12-05T13:23:04.244936+00:00",
-        "sha256": "663b8f83daf2e1547ebc0e73b698dff42a806902b36d21621526ac7439316b26"
+        "retrieved_at": "2026-12-05T21:54:51.244000+00:00",
+        "sha256": "10c99e5d09c4becb207b03bae2b84099a407823feebeb07e87f513631b4d7453"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910063",
-        "retrieved_at": "2026-12-05T13:23:04.673705+00:00",
-        "sha256": "2695e44eb68456c0a3806ae34ce8f80d3667ecee0e28dbcca13c5ed5b5b800eb"
+        "retrieved_at": "2026-12-05T21:54:51.628406+00:00",
+        "sha256": "aa0427d9dc9d63805efee3d6ba5d41d90f6956f4d13e36195c339372c4fa1745"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910064",
-        "retrieved_at": "2026-12-05T13:23:05.058416+00:00",
-        "sha256": "ab733a8f65b3aae30642bcd0dd950b859eae8d5268e20b7d42b8321f3986b9b4"
+        "retrieved_at": "2026-12-05T21:54:51.993260+00:00",
+        "sha256": "b3f4089daa592839fd00eb2cdd53bda121d88ab2cb9374688710e75d79dd383e"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910065",
-        "retrieved_at": "2026-12-05T13:23:05.442865+00:00",
-        "sha256": "72c180c1ec1d75037f39a2e659cc2a4fd6be50fb8037b66935a81a900f49f650"
+        "retrieved_at": "2026-12-05T21:54:52.373952+00:00",
+        "sha256": "d2e21e4138b3653eb0ab699808bf926e735008b4e5d90537cba907eba2337971"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910066",
-        "retrieved_at": "2026-12-05T13:23:05.802459+00:00",
-        "sha256": "4f145af62345f9381075db651740e0a84d6adda1ae7ea3e8448d515d804672d7"
+        "retrieved_at": "2026-12-05T21:54:52.810751+00:00",
+        "sha256": "3e10953081eed6cd5007fd8421c3a1b019797a375132eae95246214ed1bd2cd7"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910067",
-        "retrieved_at": "2026-12-05T13:23:06.178420+00:00",
-        "sha256": "651dcc75bff06c7582eb2dc6668794729123bf62a5d91e5a03d1d55afd2fa115"
+        "retrieved_at": "2026-12-05T21:54:53.185018+00:00",
+        "sha256": "3534a9aaea28d97c03a13bce8c3f1cc491fad50140a5d177db1fb0e55456301c"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910068",
-        "retrieved_at": "2026-12-05T13:23:06.562492+00:00",
-        "sha256": "9d7d018621c81935b8d64095e218191e65d90a4ac082606d886952aec42faebc"
+        "retrieved_at": "2026-12-05T21:54:53.655392+00:00",
+        "sha256": "f6c6f5cac583ee06ec01366e050a00dd4bfe39507c44e2618c192f745de739f4"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910069",
-        "retrieved_at": "2026-12-05T13:23:06.961618+00:00",
-        "sha256": "2480036a5d736837c2825848ef20ef4a65386665338320a9f1e366a65eee0bc2"
+        "retrieved_at": "2026-12-05T21:54:54.038954+00:00",
+        "sha256": "eba142e2115c0e33e0f608bdd9e307599a6aa13dbc87604d28dd612d93f80dc8"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910070",
-        "retrieved_at": "2026-12-05T13:23:07.350962+00:00",
-        "sha256": "8ad6deba47d07db3be17eb418ff9cde70d0252c4dc928e8e56cd36135be232b0"
+        "retrieved_at": "2026-12-05T21:54:54.570678+00:00",
+        "sha256": "5752eb26d6823016ed2ab885bc354d9c84e2ccc7f9026e9420c279182a7ebb2a"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910071",
-        "retrieved_at": "2026-12-05T13:23:07.714877+00:00",
-        "sha256": "9d38362c8c4f55b5bee51f913d750cc420ca09c1bab8d9d4472aac582f044ea9"
+        "retrieved_at": "2026-12-05T21:54:54.995323+00:00",
+        "sha256": "ca979d5cf5ba91b970d21fad15bdee2fd69d28b15dfa7c75a1359caa56ab270d"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910072",
-        "retrieved_at": "2026-12-05T13:23:08.131834+00:00",
-        "sha256": "f76c4e4665bd04318cb4bd562b1b6df9bd8b6f4d9fcd36225ab9a9f8013eb580"
+        "retrieved_at": "2026-12-05T21:54:55.375092+00:00",
+        "sha256": "aad72e55795f6f6ca80f621879b2d1f72db8e02a52792d534f4a4919294fd48f"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910073",
-        "retrieved_at": "2026-12-05T13:23:08.505130+00:00",
-        "sha256": "eb1aa7e5c016e89aa4825c5db63e857958091d3e033a29bc90346fdc2b891d2e"
+        "retrieved_at": "2026-12-05T21:54:55.784634+00:00",
+        "sha256": "5f0cf39122ad9942990dc4d5a8c51cad54c0d88f1b6ba31ddb42dc113ec3e68d"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910074",
-        "retrieved_at": "2026-12-05T13:23:08.922461+00:00",
-        "sha256": "d1db41b5f3962ffa36b836c000d554a49fad8ff92b8525253ce66bb88c0b4af4"
+        "retrieved_at": "2026-12-05T21:54:56.235735+00:00",
+        "sha256": "c5a4ad0f59986dfe1368a0d28b1121ecb664948e6183dffeefcb6a750ed9e6af"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910075",
-        "retrieved_at": "2026-12-05T13:23:09.387426+00:00",
-        "sha256": "cc2dde2c071d32c0ca49c2b3ac0a32c314a19b0053de35e76ce0bbd8064e6cb6"
+        "retrieved_at": "2026-12-05T21:54:56.690406+00:00",
+        "sha256": "f1734677369e0c756e1b91763e4afa8ded1828040ce022f99db8eaf67fb2f056"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910076",
-        "retrieved_at": "2026-12-05T13:23:09.767197+00:00",
-        "sha256": "aee41b0b81194b41d7d3e9c46774e69070afffb3cc94849151c4f1f99b3b0e0d"
+        "retrieved_at": "2026-12-05T21:54:57.083828+00:00",
+        "sha256": "f728a35975f3c9a942559c068c3fa8d879d09246266bef94a6f535fd5a4e0d3d"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910077",
-        "retrieved_at": "2026-12-05T13:23:10.137490+00:00",
-        "sha256": "b172f6ec11f65a2fc4fc15e4af08038fdfe6f5fed79db78821ffb807b638fdac"
+        "retrieved_at": "2026-12-05T21:54:57.632007+00:00",
+        "sha256": "66e214985386929432c5a8811522152ce7769c1d7556d6e03d1ec07f40823219"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910078",
-        "retrieved_at": "2026-12-05T13:23:10.538314+00:00",
-        "sha256": "f5f79a0a28c02ec8aa9bbde0f532022e9670d9afd6c45a8240034994bf409ddf"
+        "retrieved_at": "2026-12-05T21:54:58.006924+00:00",
+        "sha256": "021c9fd15c347bcad3f74485a7007d9adc5a045e685ddb877803448845204528"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910079",
-        "retrieved_at": "2026-12-05T13:23:10.926777+00:00",
-        "sha256": "2004c211128e1ad6dc38f6d0900c7f4d6fb4478df8e25af868b2d59f738e51d6"
+        "retrieved_at": "2026-12-05T21:54:58.407671+00:00",
+        "sha256": "d6cb799b7a669df6fba3660357fbea22a2ba849e8adb369dcf930b65216f34d9"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910080",
-        "retrieved_at": "2026-12-05T13:23:11.304700+00:00",
-        "sha256": "9fdb843ba5790fac72116f53b33fef8fcf9567bb86dde6e550ad926be40e8be0"
+        "retrieved_at": "2026-12-05T21:54:58.811175+00:00",
+        "sha256": "4f3aef20722ba11ced1801346eb071472766085c6e7a31b5065151bdc2504d18"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910081",
-        "retrieved_at": "2026-12-05T13:23:11.661642+00:00",
-        "sha256": "d2a18525ef181c3fb7139c03af1c38f3a641201b9cbb87544f502acf5588020a"
+        "retrieved_at": "2026-12-05T21:54:59.198715+00:00",
+        "sha256": "23bc224607e05404c736d6cea7f7c89dfaa0c499cd57439078185e025ffe2dbc"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910082",
-        "retrieved_at": "2026-12-05T13:23:12.072843+00:00",
-        "sha256": "cdcd1511c4d26015a9a3f889489a8a11a3510c9dbd176912ce0489378593a8d2"
+        "retrieved_at": "2026-12-05T21:54:59.616844+00:00",
+        "sha256": "313815111f83d81583f4888d88c6f0e151b2678e113b53014d67b3f82d9b52df"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910083",
-        "retrieved_at": "2026-12-05T13:23:12.436628+00:00",
-        "sha256": "8ee4347107a181f8898a0fd9e105d56465ee022ae365eb0806eb8609a5b2446a"
+        "retrieved_at": "2026-12-05T21:55:00.048706+00:00",
+        "sha256": "0c83852660d0d37fe802da987297548c5d24ebb1cb13a0f3d2fe49b53ad1bc4c"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910084",
-        "retrieved_at": "2026-12-05T13:23:12.801433+00:00",
-        "sha256": "976e0d54519b015b7d67dac547269e454980424f8248d4083483a4dee4ac19f0"
+        "retrieved_at": "2026-12-05T21:55:00.425195+00:00",
+        "sha256": "43b978387ac8627e71d22fb59fb3a414ad8d71f6d9ee66a73b0363c2e963217f"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910085",
-        "retrieved_at": "2026-12-05T13:23:13.215904+00:00",
-        "sha256": "5b23623ddd68c71bf1fa2a06b1262da5d1315de882c1d72f18692b7f0efde4fb"
+        "retrieved_at": "2026-12-05T21:55:00.808850+00:00",
+        "sha256": "460255342a49474259f1e05ed75dc6852f0fdbc02c50f75906f8d58ff12595d7"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910088",
-        "retrieved_at": "2026-12-05T13:23:14.305253+00:00",
-        "sha256": "b16e6f15083c536e5d0765542175337d99a3db202f88a7b80b209aa19bfc2c42"
+        "retrieved_at": "2026-12-05T21:55:02.147619+00:00",
+        "sha256": "b51d2099e9f22f13df73911e74c265c9e3a57deb3dbabdb0e2e649a709155a0a"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086",
-        "retrieved_at": "2026-12-05T13:23:13.570449+00:00",
-        "sha256": "631c15c5ffb26264df8774390a17d13e3ee917a19550bbefda910f71b748fdd7"
+        "retrieved_at": "2026-12-05T21:55:01.227664+00:00",
+        "sha256": "bcfaaba0d6ca42b82b230d355efa0ad8f95c2aeaab1e7eb5859115a8e59dbcb4"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087",
-        "retrieved_at": "2026-12-05T13:23:13.935534+00:00",
-        "sha256": "1f6f7c51d8a882b3de40afea82bc53604faf273748bf5f81015428ec016e6cc7"
+        "retrieved_at": "2026-12-05T21:55:01.618025+00:00",
+        "sha256": "bed2bc454fcd52fa8418066be5a09f10685ffac05148a50ae218799bcdf88d16"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910089",
-        "retrieved_at": "2026-12-05T13:23:14.696328+00:00",
-        "sha256": "d918ce1f906dc75ca4502f856c4f3e5c390b3b046052e128343d2742b9334cb1"
+        "retrieved_at": "2026-12-05T21:55:02.716040+00:00",
+        "sha256": "56986c6a5559821230afc9bc4fc64f11bd3f084b47ce0a097e01149388678776"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
-        "retrieved_at": "2026-12-05T13:22:56.221561+00:00",
-        "sha256": "0b5aa983db5ee6c331219ffd44764b791211522e6e286ee99da4cbcadcd43948"
+        "retrieved_at": "2026-12-05T21:54:43.781776+00:00",
+        "sha256": "7a492104887e04e0c37b47bb7f0c554c9f932e5f552f550589a4892a73a3aacb"
       },
       {
         "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
-        "retrieved_at": "2026-12-05T13:22:56.640549+00:00",
-        "sha256": "05b0263d1fc381798007bff2d44916715ba2219d3642b3a128fcaeb48678c659"
+        "retrieved_at": "2026-12-05T21:54:44.252424+00:00",
+        "sha256": "d5136b6201a2d4a54e5744598dfedca679f2a4d663e22aa3e4e2386620e5939c"
       },
       {
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645",
-        "retrieved_at": "2026-12-05T13:23:19.799942+00:00"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5",
+        "retrieved_at": "2026-12-05T21:55:07.233496+00:00"
       }
     ],
     "state_sha256": "3385f25ba966db96e2d24dffefe36a7ec513e1f77101abd7bb63609d073d5b4a",
@@ -803690,9 +805298,9 @@
       ],
       "injuries": {
         "state": "available",
-        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_08_15AM.pdf",
-        "published_at": "2026-12-05T08:15:00-05:00",
-        "sha256": "8f8a1385876fe93507d04c58d684b7b872f5ff3366873215a8e655035ee81645"
+        "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf",
+        "published_at": "2026-12-05T16:45:00-05:00",
+        "sha256": "c95554fe41f3403da08254af22d6ff60f82680745925d6b0d528a48177df12d5"
       }
     },
     "policy": "Source-completion event replay for rating state; observed runs issue upcoming revisions. No historical forecast fabrication.",
