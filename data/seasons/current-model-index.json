@@ -45,18 +45,18 @@
     },
     "2026-27": {
       "file": "2026-27/current-model.json",
-      "source_result_sha256": "bd6709aca3cbf31c94831025dc561c6dccfe761c7d75ec9ea30f9fcc02887f9c",
-      "input_sha256": "4763ba17ab3a08bde7cb21439a50efc6a2a74d980d8eb7d6bd9e5f992c7099e4",
-      "result_sha256": "ad0df123864221f58172d6cc992325faf5bd107612e45b1be464fbebcd04d428",
-      "games": 340,
+      "source_result_sha256": "dbf59632d4c759d6dd9b523776d282913ab0e79fadbf978fdb45e15c8236dcef",
+      "input_sha256": "0da2b7a3dae06ea872ca3f064ea5a8e2dcaefc120005a329cebc1663628e33c5",
+      "result_sha256": "dbd27f3ca7dcf593c83da8e62914691827b7d3c2d0f12f2c755c4160c1803166",
+      "games": 341,
       "evaluation_role": "post_fit_replay"
     }
   },
   "summary": {
-    "games": 6490,
-    "log_loss": 0.6079694270319854,
-    "brier_score": 0.21038726181013442,
-    "winner_accuracy": 0.6677966101694915,
+    "games": 6491,
+    "log_loss": 0.6080033280864185,
+    "brier_score": 0.21040369682775661,
+    "winner_accuracy": 0.667693729779695,
     "tie_policy": "pick home when probability equals 0.5",
     "calibration": [
       {
@@ -97,9 +97,9 @@
       {
         "lower": 0.5,
         "upper": 0.6,
-        "games": 1207,
-        "mean_probability": 0.5503695952618025,
-        "observed_home_win_rate": 0.5724937862468932
+        "games": 1208,
+        "mean_probability": 0.5503801229085766,
+        "observed_home_win_rate": 0.5720198675496688
       },
       {
         "lower": 0.6,
@@ -134,10 +134,10 @@
   "season_summary": [
     {
       "Season": "2026-27",
-      "Games": 340,
-      "Winner accuracy": 0.6235294117647059,
-      "Brier score": 0.22215423254762748,
-      "Log loss": 0.6350001946163746,
+      "Games": 341,
+      "Winner accuracy": 0.6217008797653959,
+      "Brier score": 0.22243256899527614,
+      "Log loss": 0.6355662385364363,
       "Evaluation role": "Post-fit reconstruction"
     },
     {
@@ -2285,30 +2285,30 @@
     {
       "Season": "2026-27",
       "Team": "Atlanta Hawks",
-      "Games": 22,
-      "Winner accuracy": 0.45454545454545453,
-      "Brier score": 0.26228712747669464,
-      "Log loss": 0.7199822988247138,
-      "Expected wins": 13.701825334938267,
+      "Games": 23,
+      "Winner accuracy": 0.43478260869565216,
+      "Brier score": 0.26466885937752577,
+      "Log loss": 0.7246796411087449,
+      "Expected wins": 14.264912327503191,
       "Actual wins": 14,
-      "Wins \u2212 expected": 0.2981746650617332,
-      "Mean forecast": 0.622810242497194,
-      "Actual win rate": 0.6363636363636364,
-      "Calibration gap (pp)": 1.3553393866442416
+      "Wins \u2212 expected": -0.2649123275031915,
+      "Mean forecast": 0.6202135794566604,
+      "Actual win rate": 0.6086956521739131,
+      "Calibration gap (pp)": -1.1517927282747455
     },
     {
       "Season": "2026-27",
       "Team": "Boston Celtics",
-      "Games": 23,
-      "Winner accuracy": 0.6956521739130435,
-      "Brier score": 0.19777375951511317,
-      "Log loss": 0.5816599669731829,
-      "Expected wins": 14.190444896651082,
-      "Actual wins": 15,
-      "Wins \u2212 expected": 0.8095551033489183,
-      "Mean forecast": 0.6169758650717861,
-      "Actual win rate": 0.6521739130434783,
-      "Calibration gap (pp)": 3.5198047971692104
+      "Games": 24,
+      "Winner accuracy": 0.6666666666666666,
+      "Brier score": 0.20274430958514228,
+      "Log loss": 0.59192501715586,
+      "Expected wins": 14.627357904086157,
+      "Actual wins": 16,
+      "Wins \u2212 expected": 1.372642095913843,
+      "Mean forecast": 0.6094732460035899,
+      "Actual win rate": 0.6666666666666666,
+      "Calibration gap (pp)": 5.719342066307679
     },
     {
       "Season": "2026-27",
@@ -2762,13 +2762,13 @@
       },
       {
         "Probability range": "50\u201360%",
-        "Games": 81,
+        "Games": 82,
         "Wins": 43,
-        "Mean forecast": 0.5478099847581567,
-        "Actual win rate": 0.5308641975308642,
-        "Winner accuracy": 0.5308641975308642,
-        "Calibration gap (pp)": -1.6945787227292441,
-        "Observed-rate 95% interval": "42.3%\u201363.6%",
+        "Mean forecast": 0.5479962897314099,
+        "Actual win rate": 0.524390243902439,
+        "Winner accuracy": 0.524390243902439,
+        "Calibration gap (pp)": -2.3606045828970883,
+        "Observed-rate 95% interval": "41.8%\u201362.9%",
         "Evidence": "Read with sampling uncertainty"
       },
       {
@@ -2863,13 +2863,13 @@
       },
       {
         "Probability range": "40\u201350%",
-        "Games": 58,
-        "Wins": 30,
-        "Mean forecast": 0.4606696725240156,
-        "Actual win rate": 0.5172413793103449,
-        "Winner accuracy": 0.4827586206896552,
-        "Calibration gap (pp)": 5.6571706786329266,
-        "Observed-rate 95% interval": "39.2%\u201364.1%",
+        "Games": 59,
+        "Wins": 31,
+        "Mean forecast": 0.46026701718352503,
+        "Actual win rate": 0.5254237288135594,
+        "Winner accuracy": 0.4745762711864407,
+        "Calibration gap (pp)": 6.515671163003428,
+        "Observed-rate 95% interval": "40.0%\u201364.7%",
         "Evidence": "Read with sampling uncertainty"
       },
       {
