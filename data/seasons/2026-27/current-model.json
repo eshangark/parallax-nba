@@ -26,10 +26,10 @@
     },
     "evaluation_role": "post_fit_replay",
     "metrics": {
-      "games": 185,
-      "log_loss": 0.655954770634391,
-      "brier_score": 0.23095703671091303,
-      "winner_accuracy": 0.5945945945945946,
+      "games": 186,
+      "log_loss": 0.6535924627148425,
+      "brier_score": 0.22991918146221907,
+      "winner_accuracy": 0.5967741935483871,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
         {
@@ -42,9 +42,9 @@
         {
           "lower": 0.1,
           "upper": 0.2,
-          "games": 9,
-          "mean_probability": 0.16652399509198945,
-          "observed_home_win_rate": 0.3333333333333333
+          "games": 10,
+          "mean_probability": 0.16934361665247866,
+          "observed_home_win_rate": 0.3
         },
         {
           "lower": 0.2,
@@ -105,10 +105,10 @@
       ]
     },
     "metrics_all_issued": {
-      "games": 341,
-      "log_loss": 0.6355662385364363,
-      "brier_score": 0.22243256899527614,
-      "winner_accuracy": 0.6217008797653959,
+      "games": 342,
+      "log_loss": 0.6343410901711204,
+      "brier_score": 0.22189304674807894,
+      "winner_accuracy": 0.6228070175438597,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
         {
@@ -121,9 +121,9 @@
         {
           "lower": 0.1,
           "upper": 0.2,
-          "games": 17,
-          "mean_probability": 0.16819327766216668,
-          "observed_home_win_rate": 0.23529411764705882
+          "games": 18,
+          "mean_probability": 0.16966699616409528,
+          "observed_home_win_rate": 0.2222222222222222
         },
         {
           "lower": 0.2,
@@ -188,210 +188,210 @@
       {
         "team_id": "24",
         "team": "San Antonio Spurs",
-        "elo": 1697.97897380538,
-        "games": 24,
-        "wins": 19
+        "elo": 1716.2207061396161,
+        "games": 25,
+        "wins": 20
       },
       {
         "team_id": "2",
         "team": "Boston Celtics",
-        "elo": 1685.245128250001,
+        "elo": 1684.8627918374727,
         "games": 24,
         "wins": 16
       },
       {
         "team_id": "10",
         "team": "Houston Rockets",
-        "elo": 1683.2800287869145,
+        "elo": 1682.8976923743862,
         "games": 23,
         "wins": 18
       },
       {
         "team_id": "16",
         "team": "Minnesota Timberwolves",
-        "elo": 1667.7128565817143,
+        "elo": 1667.330520169186,
         "games": 24,
         "wins": 18
       },
       {
         "team_id": "13",
         "team": "Los Angeles Lakers",
-        "elo": 1651.0000266346321,
+        "elo": 1650.6176902221039,
         "games": 23,
         "wins": 18
       },
       {
         "team_id": "8",
         "team": "Detroit Pistons",
-        "elo": 1634.6652622028982,
+        "elo": 1634.28292579037,
         "games": 22,
         "wins": 14
       },
       {
         "team_id": "22",
         "team": "Portland Trail Blazers",
-        "elo": 1629.6049223223256,
+        "elo": 1629.2225859097973,
         "games": 23,
         "wins": 15
       },
       {
         "team_id": "20",
         "team": "Philadelphia 76ers",
-        "elo": 1617.2612850398818,
+        "elo": 1616.8789486273536,
         "games": 24,
         "wins": 18
       },
       {
         "team_id": "1",
         "team": "Atlanta Hawks",
-        "elo": 1590.8769679791699,
+        "elo": 1590.4946315666416,
         "games": 23,
         "wins": 14
       },
       {
         "team_id": "14",
         "team": "Miami Heat",
-        "elo": 1588.3983230079875,
+        "elo": 1588.0159865954593,
         "games": 22,
         "wins": 14
       },
       {
-        "team_id": "29",
-        "team": "Memphis Grizzlies",
-        "elo": 1561.9230441649402,
-        "games": 24,
-        "wins": 16
-      },
-      {
         "team_id": "7",
         "team": "Denver Nuggets",
-        "elo": 1554.889804407067,
+        "elo": 1554.5074679945387,
         "games": 21,
         "wins": 12
       },
       {
+        "team_id": "29",
+        "team": "Memphis Grizzlies",
+        "elo": 1554.3867313814917,
+        "games": 25,
+        "wins": 16
+      },
+      {
         "team_id": "19",
         "team": "Orlando Magic",
-        "elo": 1551.1974359060368,
+        "elo": 1550.8150994935086,
         "games": 21,
         "wins": 11
       },
       {
         "team_id": "18",
         "team": "New York Knicks",
-        "elo": 1534.048598005024,
+        "elo": 1533.6662615924956,
         "games": 23,
         "wins": 12
       },
       {
         "team_id": "25",
         "team": "Oklahoma City Thunder",
-        "elo": 1519.6992761984977,
+        "elo": 1519.3169397859695,
         "games": 23,
         "wins": 11
       },
       {
         "team_id": "5",
         "team": "Cleveland Cavaliers",
-        "elo": 1483.9922437055602,
+        "elo": 1483.609907293032,
         "games": 23,
         "wins": 10
       },
       {
         "team_id": "21",
         "team": "Phoenix Suns",
-        "elo": 1474.7772857870664,
+        "elo": 1474.394949374538,
         "games": 22,
         "wins": 10
       },
       {
         "team_id": "28",
         "team": "Toronto Raptors",
-        "elo": 1470.1822283901247,
+        "elo": 1469.7998919775964,
         "games": 22,
         "wins": 9
       },
       {
         "team_id": "6",
         "team": "Dallas Mavericks",
-        "elo": 1469.3942377674832,
+        "elo": 1469.011901354955,
         "games": 22,
         "wins": 12
       },
       {
         "team_id": "9",
         "team": "Golden State Warriors",
-        "elo": 1459.8354271507094,
+        "elo": 1459.4530907381811,
         "games": 22,
         "wins": 12
       },
       {
         "team_id": "11",
         "team": "Indiana Pacers",
-        "elo": 1420.0669566884044,
+        "elo": 1419.6846202758761,
         "games": 23,
         "wins": 9
       },
       {
         "team_id": "12",
         "team": "LA Clippers",
-        "elo": 1393.7023127575872,
+        "elo": 1393.3199763450589,
         "games": 22,
         "wins": 5
       },
       {
         "team_id": "4",
         "team": "Chicago Bulls",
-        "elo": 1387.290442147262,
+        "elo": 1386.9081057347337,
         "games": 22,
         "wins": 8
       },
       {
         "team_id": "30",
         "team": "Charlotte Hornets",
-        "elo": 1383.108639789892,
+        "elo": 1382.7263033773638,
         "games": 21,
         "wins": 5
       },
       {
         "team_id": "15",
         "team": "Milwaukee Bucks",
-        "elo": 1344.5750440602608,
+        "elo": 1344.1927076477325,
         "games": 24,
         "wins": 5
       },
       {
         "team_id": "3",
         "team": "New Orleans Pelicans",
-        "elo": 1340.7442030776906,
+        "elo": 1340.3618666651623,
         "games": 24,
         "wins": 7
       },
       {
         "team_id": "17",
         "team": "Brooklyn Nets",
-        "elo": 1336.095963299417,
+        "elo": 1335.7136268868887,
         "games": 22,
         "wins": 7
       },
       {
         "team_id": "26",
         "team": "Utah Jazz",
-        "elo": 1330.4548176891797,
+        "elo": 1330.0724812766514,
         "games": 24,
         "wins": 6
       },
       {
         "team_id": "27",
         "team": "Washington Wizards",
-        "elo": 1319.7159834096528,
+        "elo": 1319.3336469971246,
         "games": 23,
         "wins": 8
       },
       {
         "team_id": "23",
         "team": "Sacramento Kings",
-        "elo": 1218.282280987241,
+        "elo": 1217.8999445747127,
         "games": 22,
         "wins": 2
       }
@@ -16895,11 +16895,60 @@
         "away_rating_after": 1685.245128250001,
         "home_rating_change": -10.505281524972133,
         "away_rating_change": 23.31939441432087
+      },
+      {
+        "game_id": "401937080",
+        "start": "2026-12-09T02:30Z",
+        "home": "Memphis Grizzlies",
+        "away": "San Antonio Spurs",
+        "home_rating": 1562.3806910538453,
+        "away_rating": 1698.4366206942852,
+        "home_probability": 0.1947202106968816,
+        "away_probability": 0.8052797893031184,
+        "home_context": {
+          "rest": 2,
+          "travel": 2970.5704860265455,
+          "timezone_change": 2.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 3,
+          "travel": 676.2791733136257,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.6609259259259259,
+        "away_sos": 0.5865998544531154,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.3394769761210215,
+        "base_away_probability": 0.6605230238789785,
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "submitted",
+          "away": "submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_30PM.pdf",
+          "published_at": "2026-12-08T13:30:00-05:00",
+          "sha256": "8625ea45ee9d24bd159f21a528ffd466488fc90ed896704d10b32a0726f0ca63"
+        },
+        "injury_status": "complete",
+        "kind": "current_method_replay",
+        "forecast_cutoff": "2026-12-08T18:31:43.958716+00:00",
+        "replay_input_basis": "captured_report_and_prior_player_history",
+        "eligible_for_evaluation": true,
+        "home_win": 0,
+        "home_score": 91,
+        "away_score": 109,
+        "home_rating_after": 1554.3867313814917,
+        "away_rating_after": 1716.2207061396161,
+        "home_rating_change": -7.536312783448466,
+        "away_rating_change": 18.241732334236076
       }
     ],
     "replay_policy": "current-method-v1"
   },
-  "input_sha256": "0da2b7a3dae06ea872ca3f064ea5a8e2dcaefc120005a329cebc1663628e33c5",
-  "source_result_sha256": "dbf59632d4c759d6dd9b523776d282913ab0e79fadbf978fdb45e15c8236dcef",
+  "input_sha256": "7c5c8634f8ae01aa96b7d250b337b9ef43ffd017561e627516b9a738bcac8036",
+  "source_result_sha256": "9da5248c1d9406aa317152ddc928fbcd4af2f3f90f897d73d45b5ea224ccdae4",
   "provenance": "Current-method retrospective reconstruction; original issued forecasts and chronological backtests remain separate."
 }
