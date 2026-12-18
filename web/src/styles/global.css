@@ -146,6 +146,7 @@ pre { overflow:auto; }
 .card-pricing:hover { text-decoration:underline; }
 .contract { scroll-margin-top:16px; }
 .contract .filters { max-width:620px; }
+.contract-field { display:grid; gap:5px; }
 .contract-values { margin-block:16px; grid-template-columns:repeat(2,minmax(0,1fr)); }
 .contract-values dt { color:var(--muted); font-size:.84rem; }
 .contract-values dd { font:700 1.85rem var(--display); }
@@ -155,17 +156,16 @@ pre { overflow:auto; }
 .home-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 12px; }
 .home-links a:hover { border-color:var(--accent); }
 .home-links p { color:var(--muted); margin-bottom:0; }
-.contract-field { display:grid; gap:5px; }
 .step-chart { list-style:none; padding:0; margin:16px 0; display:grid; gap:10px; }
 .step-chart li { display:grid; grid-template-columns:minmax(80px,1fr) minmax(70px,2fr) 4.2em; align-items:center; gap:10px; font-size:.82rem; }
 .step-chart strong { text-align:right; }
 .step-chart meter { width:100%; accent-color:var(--accent); }
 .step-chart meter::-webkit-meter-optimum-value { background:var(--accent); }
-.rate-track,.price-scale { position:relative; display:block; height:6px; margin-inline:5px; border-radius:4px; background:#525965; }
-.rate-track i,.price-scale i,.price-scale b { position:absolute; top:50%; width:10px; height:10px; background:var(--accent); transform:translate(-50%,-50%); border-radius:50%; }
-.rate-track .predicted,.price-scale i { background:var(--panel); border:2px solid var(--text); border-radius:0; transform:translate(-50%,-50%) rotate(45deg); }
-.chart-key,.scale-key { display:flex; gap:16px; color:var(--muted); font-size:.82rem; }
-.chart-key span:first-child,.scale-key span:first-child { color:var(--accent); }
+.rate-track { position:relative; display:block; height:6px; margin-inline:5px; border-radius:4px; background:#525965; }
+.rate-track i { position:absolute; top:50%; width:10px; height:10px; background:var(--accent); transform:translate(-50%,-50%); border-radius:50%; }
+.rate-track .predicted { background:var(--panel); border:2px solid var(--text); border-radius:0; transform:translate(-50%,-50%) rotate(45deg); }
+.chart-key { display:flex; gap:16px; color:var(--muted); font-size:.82rem; }
+.chart-key span:first-child { color:var(--accent); }
 @media (max-width: 535px) { .home-links { grid-template-columns:1fr; } }
 
 .demo-video { display:block; width:100%; aspect-ratio:16 / 9; margin-top:16px; background:#111316; border:1px solid var(--line); border-radius:8px; }

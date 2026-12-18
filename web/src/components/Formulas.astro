@@ -84,15 +84,14 @@ const groups = [
     ],
   },
   {
-    title: 'Contract pricing before fees',
+    title: 'Contract pricing with fees',
     notation: [
-      ['q · a', 'The selected team’s win probability as a decimal and the entered purchase price in cents.'],
-      ['Fair contract price · Expected profit', 'The model’s estimated contract value and the average profit per contract implied by the forecast, both in cents.'],
-      ['Break-even probability', 'The win rate that would cover the entered purchase price before fees.'],
+      ['q · p · n', 'The selected team’s win probability, quoted price in dollars, and number of contracts.'],
+      ['F · C', 'The estimated entry fee and total cost in dollars. The standard taker fee estimate rounds up to a whole cent.'],
     ],
-    description: 'For a contract paying $1 on a win and $0 on a loss, q is the selected team’s forecast and a is the buy price in cents.',
+    description: 'A winning contract pays $1. The budget calculation finds the largest quantity in hundredths of a contract whose total cost fits the budget.',
     formulas: [
-      math`\begin{aligned}\text{Fair contract price}&=100q\\ \text{Expected profit}&=100q-a\\ \text{Break-even probability}&=a/100\\ \text{Win profit}&=100-a\\ \text{Loss profit}&=-a\end{aligned}`,
+      math`\begin{aligned}F&=\left\lceil 100\cdot0.07np(1-p)\right\rceil/100\\C&=np+F\\\text{Expected net profit}&=nq-C\\\text{Win net profit}&=n-C\\\text{Loss net result}&=-C\\\text{Break-even probability}&=C/n\end{aligned}`,
     ],
   },
 ];
