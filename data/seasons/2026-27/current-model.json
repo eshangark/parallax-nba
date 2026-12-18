@@ -27,8 +27,8 @@
     "evaluation_role": "post_fit_replay",
     "metrics": {
       "games": 242,
-      "log_loss": 0.652044817857901,
-      "brier_score": 0.22957072044228607,
+      "log_loss": 0.6520678825971568,
+      "brier_score": 0.22957968675657578,
       "winner_accuracy": 0.5950413223140496,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
@@ -43,42 +43,42 @@
           "lower": 0.1,
           "upper": 0.2,
           "games": 10,
-          "mean_probability": 0.16934361665247866,
+          "mean_probability": 0.16954427019890267,
           "observed_home_win_rate": 0.3
         },
         {
           "lower": 0.2,
           "upper": 0.3,
-          "games": 28,
-          "mean_probability": 0.25761123788590845,
-          "observed_home_win_rate": 0.39285714285714285
+          "games": 27,
+          "mean_probability": 0.25604808878218044,
+          "observed_home_win_rate": 0.4074074074074074
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "games": 38,
-          "mean_probability": 0.34713469724766466,
-          "observed_home_win_rate": 0.3157894736842105
+          "games": 39,
+          "mean_probability": 0.34594380417888865,
+          "observed_home_win_rate": 0.3076923076923077
         },
         {
           "lower": 0.4,
           "upper": 0.5,
           "games": 39,
-          "mean_probability": 0.44687985537736397,
+          "mean_probability": 0.44688984303067153,
           "observed_home_win_rate": 0.5384615384615384
         },
         {
           "lower": 0.5,
           "upper": 0.6,
           "games": 35,
-          "mean_probability": 0.5523547285078133,
+          "mean_probability": 0.5523283770871462,
           "observed_home_win_rate": 0.34285714285714286
         },
         {
           "lower": 0.6,
           "upper": 0.7,
           "games": 34,
-          "mean_probability": 0.6437250835369229,
+          "mean_probability": 0.643737487430427,
           "observed_home_win_rate": 0.5882352941176471
         },
         {
@@ -106,8 +106,8 @@
     },
     "metrics_all_issued": {
       "games": 398,
-      "log_loss": 0.6361087957165188,
-      "brier_score": 0.22281047382639066,
+      "log_loss": 0.636122820005212,
+      "brier_score": 0.22281592570593364,
       "winner_accuracy": 0.6180904522613065,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
@@ -122,42 +122,42 @@
           "lower": 0.1,
           "upper": 0.2,
           "games": 18,
-          "mean_probability": 0.16966699616409528,
+          "mean_probability": 0.16977847035655305,
           "observed_home_win_rate": 0.2222222222222222
         },
         {
           "lower": 0.2,
           "upper": 0.3,
-          "games": 45,
-          "mean_probability": 0.25206742340513644,
-          "observed_home_win_rate": 0.35555555555555557
+          "games": 44,
+          "mean_probability": 0.25098222248964946,
+          "observed_home_win_rate": 0.36363636363636365
         },
         {
           "lower": 0.3,
           "upper": 0.4,
-          "games": 60,
-          "mean_probability": 0.35081082772615063,
-          "observed_home_win_rate": 0.3333333333333333
+          "games": 61,
+          "mean_probability": 0.34998917264154816,
+          "observed_home_win_rate": 0.32786885245901637
         },
         {
           "lower": 0.4,
           "upper": 0.5,
           "games": 66,
-          "mean_probability": 0.44654463471039135,
+          "mean_probability": 0.4465505365055276,
           "observed_home_win_rate": 0.5
         },
         {
           "lower": 0.5,
           "upper": 0.6,
           "games": 56,
-          "mean_probability": 0.5478965849976534,
+          "mean_probability": 0.5478801153597365,
           "observed_home_win_rate": 0.42857142857142855
         },
         {
           "lower": 0.6,
           "upper": 0.7,
           "games": 62,
-          "mean_probability": 0.6501062868301637,
+          "mean_probability": 0.6501130889653111,
           "observed_home_win_rate": 0.5806451612903226
         },
         {
@@ -14992,8 +14992,8 @@
         "away": "New Orleans Pelicans",
         "home_rating": 1251.8949649382428,
         "away_rating": 1348.9437883034211,
-        "home_probability": 0.4971566289010718,
-        "away_probability": 0.5028433710989282,
+        "home_probability": 0.49754614738006675,
+        "away_probability": 0.5024538526199332,
         "home_context": {
           "rest": 0,
           "travel": 0.0,
@@ -15678,8 +15678,8 @@
         "away": "Los Angeles Lakers",
         "home_rating": 1358.5847815742854,
         "away_rating": 1634.5318187281628,
-        "home_probability": 0.19282937326985536,
-        "away_probability": 0.8071706267301446,
+        "home_probability": 0.19483590873409523,
+        "away_probability": 0.8051640912659048,
         "home_context": {
           "rest": 1,
           "travel": 3025.0513305234417,
@@ -16805,8 +16805,8 @@
         "away": "Golden State Warriors",
         "home_rating": 1347.1346291796947,
         "away_rating": 1452.4691679056066,
-        "home_probability": 0.650190450802179,
-        "away_probability": 0.34980954919782103,
+        "home_probability": 0.6506121831813166,
+        "away_probability": 0.34938781681868336,
         "home_context": {
           "rest": 4,
           "travel": 0.0,
@@ -17148,8 +17148,8 @@
         "away": "New Orleans Pelicans",
         "home_rating": 1335.7136268868887,
         "away_rating": 1340.3618666651623,
-        "home_probability": 0.5390863672910802,
-        "away_probability": 0.46091363270891983,
+        "home_probability": 0.5386254796636576,
+        "away_probability": 0.4613745203363424,
         "home_context": {
           "rest": 2,
           "travel": 1151.8634870606604,
@@ -18226,8 +18226,8 @@
         "away": "New Orleans Pelicans",
         "home_rating": 1236.4605165954756,
         "away_rating": 1320.481537692646,
-        "home_probability": 0.5352594462087347,
-        "away_probability": 0.46474055379126533,
+        "home_probability": 0.5347980341128085,
+        "away_probability": 0.46520196588719154,
         "home_context": {
           "rest": 2,
           "travel": 0.0,
@@ -19353,8 +19353,8 @@
         "away": "New York Knicks",
         "home_rating": 1333.2671018144904,
         "away_rating": 1559.5175874768345,
-        "home_probability": 0.29981626368656383,
-        "away_probability": 0.7001837363134362,
+        "home_probability": 0.30068986756540095,
+        "away_probability": 0.699310132434599,
         "home_context": {
           "rest": 1,
           "travel": 2686.2087586587336,
@@ -19692,7 +19692,7 @@
     ],
     "replay_policy": "current-method-v1"
   },
-  "input_sha256": "872cf32813f62280cc08326f2dba3268e71b1121eb796935cb1dfd8403547530",
+  "input_sha256": "2ccf3a49539f3effb9b62b3cf8e0df422294094c3ee880ebbaba7f95164daa49",
   "source_result_sha256": "000bf9adf1bb4f1525daa7458b00418bd74b7bf6bbcac0a5d7d064d5c8551af7",
   "provenance": "Current-method retrospective reconstruction; original issued forecasts and chronological backtests remain separate."
 }
