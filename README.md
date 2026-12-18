@@ -1,6 +1,6 @@
 # Parallax NBA
 
-**Application release: v1.0.5** · Static Astro dashboard powered by the Parallax analytics pipeline.
+**Application release: v1.1.0** · Static Astro dashboard powered by the Parallax analytics pipeline.
 
 Parallax NBA combines a mathematical model for NBA game predictions with a dashboard for understanding probabilities, evaluating historical performance and making informed betting decisions. This project is adapted from work developed for the Wharton Data Science Competition.
 
@@ -12,7 +12,7 @@ The Astro V1 dashboard presents dated matchups, team Elo histories, calibration 
 
 Parallax NBA uses the **v1.0.0 forecasting model** for forecasts, rankings, calibration, and downloads. The published probability adds a regularized injury correction to the base Elo forecast. The base probability drives the rating update. Teams carry half of their prior season's rating deviation forward.
 
-Matchups show compatible saved pregame forecasts where available. Accuracy covers historical training replays and live issued forecasts, with a source filter and counts for each type. The contract calculator uses the issued pregame forecast and an entered price to estimate profit at settlement before fees.
+Matchups show compatible saved pregame forecasts where available. Accuracy covers historical training replays and live issued forecasts, with a source filter and counts for each type. The contract calculator sizes a purchase from a dollar budget or a contract count. It estimates the standard Kalshi Quick Order fee for a single buy price and uses the issued pregame forecast to calculate fee-inclusive position totals at settlement.
 
 ## Injury data and mathematical basis
 

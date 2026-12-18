@@ -552,24 +552,24 @@ and last successful collection timestamp. A forecast's issuance time
 records collection and model execution. Public availability can lag
 that time while the site is built and deployed.
 
-\section{Contract pricing before fees}
-For a contract paying one dollar if the selected team wins and zero
-otherwise, let $q$ denote the selected team's forecast and let $a$
-denote the entered purchase price in cents. Under normal binary
-settlement the model-implied value, expected profit and break-even
-probability are
+\section{Contract pricing with fees}
+Let $q$ denote the selected team's forecast, $p$ the quoted purchase
+price in dollars, and $n$ the number of contracts. Under normal binary
+settlement, a winning contract pays one dollar. The calculator
+estimates a standard Kalshi Quick Order at a single fill price. Its
+entry fee estimate $F$ rounds up to a whole cent, matching the
+order preview convention, and its total cost is $C$:
 \begin{align}
- V_{\mathrm{model}} &= 100q, &
- \operatorname{E}[\mathrm{profit}] &= 100q-a, &
- q_{\mathrm{break-even}} &= a/100.
+ F &= \frac{\lceil 100 \cdot 0.07np(1-p)\rceil}{100}, &
+ C &= np + F, &
+ \operatorname{E}[\mathrm{net\ profit}] &= nq-C .
 \end{align}
-The realized profit in cents is $100-a$ on a win and $-a$ on a loss.
-For example, $q=0.70$ and $a=66$ give an expected profit of four cents
-per contract under the model. The calculator assumes the entered price
-is the execution price, excludes fees, and evaluates holding through
-settlement. A market comparison would require timestamped executable
-quotes and the applicable market terms and costs. The predictive
-benchmarks measure forecast quality.
+The realized net result in dollars is $n-C$ on a win and $-C$ on a
+loss. The break-even win probability is $C/n$ when that ratio is at
+most one. Budget mode chooses the largest quantity in hundredths
+of a contract with $C$ within the entered budget. Actual prices and
+fees can vary across fills and markets. The predictive benchmarks
+measure forecast quality.
 
 \section{Reproducibility}
 The repository includes source fingerprints, validation records,

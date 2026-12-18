@@ -186,21 +186,61 @@ test('team history and methodology downloads open from navigation', async ({ pag
   expect((await page.request.get(root + 'downloads/matched-evaluation.json')).status()).toBe(404);
 });
 
-test('contract calculator compares entered price with the saved probability', async ({ page }) => {
+test('contract calculator matches Kalshi Quick Order estimates in both modes', async ({ page }) => {
   const game = manifest.dates.flatMap(readSlate).find(game => game.status === 'scheduled' && game.forecast);
   await page.goto(root + 'slate/' + game.slate_date + '/');
   await page.getByRole('link', { name: 'Compare contract price for ' + game.away + ' at ' + game.home }).click();
   await expect(page).toHaveURL(/#contract-pricing$/);
-  await page.getByLabel('Buy price in cents').fill('60');
-  await expect(page.locator('[data-result=breakEven]')).toHaveText('60%');
-  await expect(page.locator('[data-result=win]')).toHaveText('+40.0¢');
-  await expect(page.locator('[data-result=loss]')).toHaveText('−60.0¢');
+
+  const result = (key: string) => page.locator('[data-result="' + key + '"]');
+  const price = page.getByLabel('Buy price in cents');
+  const mode = page.getByLabel('Size by');
+  const budget = page.getByLabel('Budget including fees ($)', { exact: true });
+  const count = page.getByRole('spinbutton', { name: 'Contract count', exact: true });
+
+  // Public Nuggets vs. Clippers Quick Order previews checked on Dec 18, 2026.
+  await price.fill('31');
+  await budget.fill('10');
+  await expect(result('quantity')).toHaveText('30.74');
+  await expect(result('fee')).toHaveText('$0.47');
+  await expect(result('total')).toHaveText('$10.00');
+  await expect(result('payout')).toHaveText('$30.74');
+
+  await price.fill('70');
+  await expect(result('quantity')).toHaveText('13.98');
+  await expect(result('total')).toHaveText('$10.00');
+
+  await mode.selectOption('contracts');
+  await expect(budget).toBeHidden();
+  await expect(result('unspent')).toBeHidden();
+  await count.fill('10');
+  await expect(result('subtotal')).toHaveText('$7.00');
+  await expect(result('fee')).toHaveText('$0.15');
+  await expect(result('total')).toHaveText('$7.15');
+  await expect(result('win')).toHaveText('+$2.85');
+  await expect(result('loss')).toHaveText('-$7.15');
+  await expect(result('breakEven')).toHaveText('71.5%');
+
   await page.getByLabel('Team', { exact: true }).selectOption({ label: game.home });
-  const gap = game.forecast.home_probability * 100 - 60;
-  const magnitude = (Math.round(Math.abs(gap) * 10) / 10).toFixed(1);
-  const sign = magnitude === '0.0' ? '' : gap > 0 ? '+' : '−';
-  await expect(page.locator('[data-result=expected]')).toHaveText(sign + magnitude + '¢');
-  await page.getByLabel('Buy price in cents').fill('101');
+  const expected = new Intl.NumberFormat('en-US', {
+    style: 'currency', currency: 'USD', signDisplay: 'exceptZero',
+  }).format(game.forecast.home_probability * 10 - 7.15);
+  await expect(result('expected')).toHaveText(expected);
+
+  await count.fill('0.5');
+  await expect(result('total')).toHaveText('$0.36');
+  await expect(result('win')).toHaveText('+$0.14');
+  await count.fill('0.01');
+  await expect(result('breakEven')).toHaveText('Unreachable');
+
+  await mode.selectOption('budget');
+  await expect(count).toBeHidden();
+  await expect(budget).toHaveValue('10');
+  await budget.fill('0.01');
+  await expect(page.getByRole('status')).toContainText('budget is too small');
+  await expect(page.locator('#price-result')).toBeHidden();
+
+  await price.fill('101');
   await expect(page.locator('#price-result')).toBeHidden();
 });
 

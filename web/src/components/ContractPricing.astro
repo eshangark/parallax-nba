@@ -5,63 +5,128 @@ const cents = (p: number) => (100 * p).toFixed(1) + '¢';
 ---
 <section id="contract-pricing" class="detail contract" aria-labelledby="contract-heading">
   <h2 id="contract-heading">Contract pricing</h2>
-  <p>A win contract pays $1 if the selected team wins. Its model-implied value is the team’s win probability expressed in cents.</p>
   <dl class="metrics contract-values">
-    <div><dt>{game.away}</dt><dd>{cents(forecast.away_probability)}</dd></div>
-    <div><dt>{game.home}</dt><dd>{cents(forecast.home_probability)}</dd></div>
+    <div><dt>{game.away} model value</dt><dd>{cents(forecast.away_probability)}</dd></div>
+    <div><dt>{game.home} model value</dt><dd>{cents(forecast.home_probability)}</dd></div>
   </dl>
   <form id="price-form">
     <div class="filters">
-      <div class="contract-field"><label for="contract-team">Team</label><select id="contract-team">
-        <option value={forecast.away_probability} selected={!homeFavored}>{game.away}</option>
-        <option value={forecast.home_probability} selected={homeFavored}>{game.home}</option>
-      </select></div>
-      <label>Buy price in cents <input id="contract-price" type="number" min="0" max="100" step="any" placeholder="e.g. 60" /></label>
+      <div class="contract-field">
+        <label for="contract-team">Team</label>
+        <select id="contract-team">
+          <option value={forecast.away_probability} selected={!homeFavored}>{game.away}</option>
+          <option value={forecast.home_probability} selected={homeFavored}>{game.home}</option>
+        </select>
+      </div>
+      <label>Buy price in cents
+        <input id="contract-price" type="number" min="0.01" max="99.99" step="0.01" placeholder="35" />
+      </label>
+      <label>Size by
+        <select id="contract-mode">
+          <option value="budget">Budget</option>
+          <option value="contracts">Contract count</option>
+        </select>
+      </label>
+      <label id="contract-budget-field">Budget including fees ($)
+        <input id="contract-budget" type="number" min="0.01" max="999999999.99" step="0.01" placeholder="10.00" />
+      </label>
+      <label id="contract-quantity-field" hidden>Contract count
+        <input id="contract-quantity" type="number" min="0.01" max="999999999.99" step="0.01" placeholder="10" disabled />
+      </label>
     </div>
-    <p id="price-message" class="subtle" aria-live="polite">Enter a buy price to compare it with the model.</p>
+    <p id="price-message" class="subtle" role="status">Enter a buy price and budget.</p>
     <dl id="price-result" class="metrics contract-values" hidden aria-live="polite">
+      <div><dt>Total cost including fees</dt><dd data-result="total"></dd></div>
+      <div><dt>Contracts</dt><dd data-result="quantity"></dd></div>
+      <div><dt>Purchase subtotal</dt><dd data-result="subtotal"></dd></div>
+      <div><dt>Estimated trading fee</dt><dd data-result="fee"></dd></div>
+      <div id="contract-unspent"><dt>Unspent budget</dt><dd data-result="unspent"></dd></div>
+      <div><dt>Payout if team wins</dt><dd data-result="payout"></dd></div>
+      <div><dt>Net profit if team wins</dt><dd data-result="win"></dd></div>
+      <div><dt>Net result if team loses</dt><dd data-result="loss"></dd></div>
+      <div><dt>Expected net profit</dt><dd data-result="expected"></dd></div>
+      <div><dt>Effective price per contract</dt><dd data-result="effective"></dd></div>
       <div><dt>Break-even win chance</dt><dd data-result="breakEven"></dd></div>
-      <div><dt>Expected profit per contract</dt><dd data-result="expected"></dd></div>
-      <div><dt>Profit if team wins</dt><dd data-result="win"></dd></div>
-      <div><dt>Profit if team loses</dt><dd data-result="loss"></dd></div>
     </dl>
   </form>
-  <div class="price-scale" aria-hidden="true"><i id="price-marker"></i><b id="value-marker"></b></div>
-  <p class="scale-key"><span>Model value</span><span>Entered price</span></p>
-  <p class="subtle">Uses the saved pregame forecast and your entered price. All figures are before fees and assume you hold through settlement.</p>
+  <p class="subtle">Estimates use the <a href="https://kalshi.com/fee-schedule">standard Kalshi taker fee</a> rounded up to a cent, a single fill price, and the saved pregame forecast. Actual fees and prices can vary. Payout assumes you hold through settlement.</p>
 </section>
 <script>
+  import { quotePurchase, sizePurchase } from '../lib/contractPricing';
+
   const form = document.querySelector<HTMLFormElement>('#price-form')!;
   const team = form.querySelector<HTMLSelectElement>('#contract-team')!;
+  const mode = form.querySelector<HTMLSelectElement>('#contract-mode')!;
   const price = form.querySelector<HTMLInputElement>('#contract-price')!;
+  const budget = form.querySelector<HTMLInputElement>('#contract-budget')!;
+  const quantity = form.querySelector<HTMLInputElement>('#contract-quantity')!;
+  const budgetField = form.querySelector<HTMLElement>('#contract-budget-field')!;
+  const quantityField = form.querySelector<HTMLElement>('#contract-quantity-field')!;
+  const unspentRow = form.querySelector<HTMLElement>('#contract-unspent')!;
   const message = form.querySelector<HTMLElement>('#price-message')!;
   const result = form.querySelector<HTMLElement>('#price-result')!;
-  const signed = (value: number) => {
-    const rounded = Math.round(Math.abs(value) * 10) / 10;
-    const sign = rounded === 0 ? '' : value > 0 ? '+' : '−';
-    return sign + rounded.toFixed(1) + '¢';
-  };
+
+  const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+  const signedDollars = new Intl.NumberFormat('en-US', {
+    style: 'currency', currency: 'USD', signDisplay: 'exceptZero',
+  });
+  const contracts = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
+  const perContract = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
+
   function update() {
-    const buy = price.valueAsNumber;
-    const priceMarker = document.querySelector<HTMLElement>('#price-marker')!;
-    const valueMarker = document.querySelector<HTMLElement>('#value-marker')!;
-    valueMarker.style.left = Number(team.value) * 100 + '%';
-    priceMarker.hidden = !Number.isFinite(buy) || !price.validity.valid;
-    priceMarker.style.left = buy + '%';
-    result.hidden = !Number.isFinite(buy) || !price.validity.valid;
-    if (result.hidden) {
-      message.textContent = price.validity.badInput || price.value
-        ? 'Enter a price from 0 to 100 cents.' : 'Enter a buy price to compare it with the model.';
+    const byBudget = mode.value === 'budget';
+    budgetField.hidden = budget.disabled = !byBudget;
+    quantityField.hidden = quantity.disabled = byBudget;
+    unspentRow.hidden = !byBudget;
+    result.hidden = true;
+
+    const size = byBudget ? budget : quantity;
+    const sizeLabel = byBudget ? 'budget' : 'contract count';
+    if (!price.validity.valid) {
+      message.textContent = 'Enter a price from 0.01 to 99.99 cents, with up to two decimal places.';
       return;
     }
-    const expected = Number(team.value) * 100 - buy;
-    const gap = Math.round(Math.abs(expected) * 10) / 10;
-    message.textContent = gap === 0 ? 'The price is within 0.05¢ of the model value.'
-      : `The buy price is ${gap.toFixed(1)}¢ ${expected > 0 ? 'below' : 'above'} the model value.`;
-    const values = { breakEven: buy + '%', expected: signed(expected), win: signed(100 - buy), loss: signed(-buy) };
+    if (!size.validity.valid) {
+      message.textContent = `Enter a positive ${sizeLabel} with up to two decimal places.`;
+      return;
+    }
+    if (!price.value || !size.value) {
+      message.textContent = `Enter a buy price and ${byBudget ? 'budget' : 'contract count'}.`;
+      return;
+    }
+
+    const buyPrice = BigInt(Math.round(price.valueAsNumber * 100));
+    const enteredSize = BigInt(Math.round(size.valueAsNumber * 100));
+    const budgetMicros = byBudget ? enteredSize * 10_000n : 0n;
+    const count = byBudget ? sizePurchase(buyPrice, budgetMicros) : enteredSize;
+    if (count === 0n) {
+      message.textContent = 'The budget is too small to buy 0.01 contracts at this price.';
+      return;
+    }
+
+    const quote = quotePurchase(buyPrice, count);
+    const payout = Number(count) / 100;
+    const cost = Number(quote.total) / 1_000_000;
+    const win = Number(count * 10_000n - quote.total) / 1_000_000;
+    const effective = Number(quote.total) / Number(count) / 100;
+    const values = {
+      total: dollars.format(cost),
+      quantity: contracts.format(payout),
+      subtotal: dollars.format(Number(quote.subtotal) / 1_000_000),
+      fee: dollars.format(Number(quote.fee) / 1_000_000),
+      unspent: byBudget ? dollars.format(Number(budgetMicros - quote.total) / 1_000_000) : '',
+      payout: dollars.format(payout),
+      win: signedDollars.format(win),
+      loss: signedDollars.format(-cost),
+      expected: signedDollars.format(Number(team.value) * payout - cost),
+      effective: perContract.format(effective) + '¢',
+      breakEven: quote.total <= count * 10_000n ? perContract.format(effective) + '%' : 'Unreachable',
+    };
     for (const [key, value] of Object.entries(values)) {
       result.querySelector(`[data-result="${key}"]`)!.textContent = value;
     }
+    message.textContent = '';
+    result.hidden = false;
   }
   form.addEventListener('input', update);
   form.addEventListener('submit', event => event.preventDefault());
