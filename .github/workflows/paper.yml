@@ -25,7 +25,7 @@ jobs:
       - name: Install XeLaTeX
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends latexmk texlive-xetex lmodern poppler-utils
+          sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-fonts-recommended lmodern poppler-utils
       - name: Compile and check the paper
         working-directory: paper
         run: |
