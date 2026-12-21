@@ -142,3 +142,11 @@ jobs:
         run: test "$EXPECTED" = "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
       - id: pages
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+
+  # Keep the PDF commit inside the release lock and after the Pages SHA check.
+  paper:
+    needs: [build, deploy]
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/paper.yml
