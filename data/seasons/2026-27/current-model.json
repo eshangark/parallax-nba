@@ -27,8 +27,8 @@
     "evaluation_role": "post_fit_replay",
     "metrics": {
       "games": 278,
-      "log_loss": 0.6517942862791389,
-      "brier_score": 0.22936623590198676,
+      "log_loss": 0.651798422108352,
+      "brier_score": 0.22936794813008143,
       "winner_accuracy": 0.5971223021582733,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
@@ -50,49 +50,49 @@
           "lower": 0.2,
           "upper": 0.3,
           "games": 31,
-          "mean_probability": 0.25501041500358557,
+          "mean_probability": 0.25500898207399186,
           "observed_home_win_rate": 0.41935483870967744
         },
         {
           "lower": 0.3,
           "upper": 0.4,
           "games": 43,
-          "mean_probability": 0.34559302868917974,
+          "mean_probability": 0.3455930295945011,
           "observed_home_win_rate": 0.27906976744186046
         },
         {
           "lower": 0.4,
           "upper": 0.5,
           "games": 43,
-          "mean_probability": 0.447604784018108,
+          "mean_probability": 0.44760478399480863,
           "observed_home_win_rate": 0.5581395348837209
         },
         {
           "lower": 0.5,
           "upper": 0.6,
           "games": 41,
-          "mean_probability": 0.550255219781321,
+          "mean_probability": 0.5502552679449983,
           "observed_home_win_rate": 0.36585365853658536
         },
         {
           "lower": 0.6,
           "upper": 0.7,
           "games": 40,
-          "mean_probability": 0.6443988999216399,
+          "mean_probability": 0.6444062464849505,
           "observed_home_win_rate": 0.55
         },
         {
           "lower": 0.7,
           "upper": 0.8,
           "games": 35,
-          "mean_probability": 0.745743951721396,
+          "mean_probability": 0.745744185901716,
           "observed_home_win_rate": 0.6857142857142857
         },
         {
           "lower": 0.8,
           "upper": 0.9,
           "games": 29,
-          "mean_probability": 0.8414482458265757,
+          "mean_probability": 0.8414431425306731,
           "observed_home_win_rate": 0.896551724137931
         },
         {
@@ -106,8 +106,8 @@
     },
     "metrics_all_issued": {
       "games": 434,
-      "log_loss": 0.6372701989842467,
-      "brier_score": 0.2232402484253976,
+      "log_loss": 0.6372728482020376,
+      "brier_score": 0.22324134519823247,
       "winner_accuracy": 0.6175115207373272,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
@@ -129,49 +129,49 @@
           "lower": 0.2,
           "upper": 0.3,
           "games": 48,
-          "mean_probability": 0.2507342136986845,
+          "mean_probability": 0.2507332882649886,
           "observed_home_win_rate": 0.375
         },
         {
           "lower": 0.3,
           "upper": 0.4,
           "games": 65,
-          "mean_probability": 0.3495081754121924,
+          "mean_probability": 0.34950817601109735,
           "observed_home_win_rate": 0.3076923076923077
         },
         {
           "lower": 0.4,
           "upper": 0.5,
           "games": 70,
-          "mean_probability": 0.4470091034849611,
+          "mean_probability": 0.44700910347064865,
           "observed_home_win_rate": 0.5142857142857142
         },
         {
           "lower": 0.5,
           "upper": 0.6,
           "games": 62,
-          "mean_probability": 0.5469396334375691,
+          "mean_probability": 0.5469396652877428,
           "observed_home_win_rate": 0.43548387096774194
         },
         {
           "lower": 0.6,
           "upper": 0.7,
           "games": 68,
-          "mean_probability": 0.6499396020600053,
+          "mean_probability": 0.649943923567835,
           "observed_home_win_rate": 0.5588235294117647
         },
         {
           "lower": 0.7,
           "upper": 0.8,
           "games": 56,
-          "mean_probability": 0.7452051235284293,
+          "mean_probability": 0.7452052698911292,
           "observed_home_win_rate": 0.6964285714285714
         },
         {
           "lower": 0.8,
           "upper": 0.9,
           "games": 41,
-          "mean_probability": 0.8427868214539563,
+          "mean_probability": 0.8427832118056349,
           "observed_home_win_rate": 0.9024390243902439
         },
         {
@@ -188,210 +188,210 @@
       {
         "team_id": "24",
         "team": "San Antonio Spurs",
-        "elo": 1710.8764847733153,
+        "elo": 1710.8773265882214,
         "games": 31,
         "wins": 25
       },
       {
         "team_id": "13",
         "team": "Los Angeles Lakers",
-        "elo": 1695.7049448546657,
+        "elo": 1695.7057593631976,
         "games": 29,
         "wins": 23
       },
       {
         "team_id": "2",
         "team": "Boston Celtics",
-        "elo": 1690.3665518727364,
+        "elo": 1690.3673936876426,
         "games": 29,
         "wins": 21
       },
       {
         "team_id": "10",
         "team": "Houston Rockets",
-        "elo": 1657.215602835339,
+        "elo": 1657.2164391056651,
         "games": 29,
         "wins": 21
       },
       {
         "team_id": "14",
         "team": "Miami Heat",
-        "elo": 1614.5927797823904,
+        "elo": 1614.593619119411,
         "games": 29,
         "wins": 20
       },
       {
         "team_id": "16",
         "team": "Minnesota Timberwolves",
-        "elo": 1608.8571706495088,
+        "elo": 1608.858012464415,
         "games": 30,
         "wins": 20
       },
       {
         "team_id": "8",
         "team": "Detroit Pistons",
-        "elo": 1594.0622796983778,
+        "elo": 1594.063121513284,
         "games": 28,
         "wins": 16
       },
       {
         "team_id": "1",
         "team": "Atlanta Hawks",
-        "elo": 1592.2194104976347,
+        "elo": 1592.2202523125409,
         "games": 28,
         "wins": 17
       },
       {
         "team_id": "22",
         "team": "Portland Trail Blazers",
-        "elo": 1579.661192138262,
+        "elo": 1579.661996883473,
         "games": 29,
         "wins": 17
       },
       {
         "team_id": "29",
         "team": "Memphis Grizzlies",
-        "elo": 1562.0689776998945,
+        "elo": 1562.055377809843,
         "games": 31,
         "wins": 20
       },
       {
         "team_id": "21",
         "team": "Phoenix Suns",
-        "elo": 1560.903800742409,
+        "elo": 1560.9046425573151,
         "games": 29,
         "wins": 15
       },
       {
         "team_id": "19",
         "team": "Orlando Magic",
-        "elo": 1559.4948626306411,
+        "elo": 1559.4954270916105,
         "games": 28,
         "wins": 15
       },
       {
         "team_id": "25",
         "team": "Oklahoma City Thunder",
-        "elo": 1547.8481159621342,
+        "elo": 1547.8489577770404,
         "games": 28,
         "wins": 15
       },
       {
         "team_id": "7",
         "team": "Denver Nuggets",
-        "elo": 1542.55122322235,
+        "elo": 1542.5520627444234,
         "games": 27,
         "wins": 15
       },
       {
         "team_id": "20",
         "team": "Philadelphia 76ers",
-        "elo": 1541.8029900104189,
+        "elo": 1541.8038317993512,
         "games": 29,
         "wins": 19
       },
       {
         "team_id": "18",
         "team": "New York Knicks",
-        "elo": 1525.33850242296,
+        "elo": 1525.339344237866,
         "games": 29,
         "wins": 15
       },
       {
         "team_id": "6",
         "team": "Dallas Mavericks",
-        "elo": 1513.0804547621126,
+        "elo": 1513.0812965770187,
         "games": 27,
         "wins": 16
       },
       {
         "team_id": "5",
         "team": "Cleveland Cavaliers",
-        "elo": 1489.4261278344652,
+        "elo": 1489.4269696493714,
         "games": 30,
         "wins": 13
       },
       {
         "team_id": "9",
         "team": "Golden State Warriors",
-        "elo": 1481.3571580276175,
+        "elo": 1481.3579998425237,
         "games": 28,
         "wins": 15
       },
       {
         "team_id": "28",
         "team": "Toronto Raptors",
-        "elo": 1467.1539698013496,
+        "elo": 1467.1547553694866,
         "games": 28,
         "wins": 12
       },
       {
         "team_id": "4",
         "team": "Chicago Bulls",
-        "elo": 1457.9797262099473,
+        "elo": 1457.9805679845008,
         "games": 29,
         "wins": 12
       },
       {
         "team_id": "30",
         "team": "Charlotte Hornets",
-        "elo": 1456.4074065863572,
+        "elo": 1456.4082474285424,
         "games": 28,
         "wins": 10
       },
       {
         "team_id": "11",
         "team": "Indiana Pacers",
-        "elo": 1453.856805978444,
+        "elo": 1453.855952983713,
         "games": 29,
         "wins": 12
       },
       {
         "team_id": "17",
         "team": "Brooklyn Nets",
-        "elo": 1385.7878686824042,
+        "elo": 1385.7887365242038,
         "games": 29,
         "wins": 11
       },
       {
         "team_id": "12",
         "team": "LA Clippers",
-        "elo": 1325.162858165837,
+        "elo": 1325.1636513692001,
         "games": 28,
         "wins": 5
       },
       {
         "team_id": "27",
         "team": "Washington Wizards",
-        "elo": 1301.4190319912902,
+        "elo": 1301.4218237234907,
         "games": 29,
         "wins": 10
       },
       {
         "team_id": "26",
         "team": "Utah Jazz",
-        "elo": 1295.4613127105113,
+        "elo": 1295.4621545254174,
         "games": 30,
         "wins": 7
       },
       {
         "team_id": "3",
         "team": "New Orleans Pelicans",
-        "elo": 1286.3774126586118,
+        "elo": 1286.3782482306976,
         "games": 31,
         "wins": 8
       },
       {
         "team_id": "15",
         "team": "Milwaukee Bucks",
-        "elo": 1275.8282559766535,
+        "elo": 1275.8290977915597,
         "games": 31,
         "wins": 5
       },
       {
         "team_id": "23",
         "team": "Sacramento Kings",
-        "elo": 1227.1367208213594,
+        "elo": 1227.126932944975,
         "games": 28,
         "wins": 4
       }
@@ -19586,10 +19586,10 @@
         "home_win": 0,
         "home_score": 100,
         "away_score": 108,
-        "home_rating_after": 1449.639931483491,
-        "away_rating_after": 1594.6963116572429,
-        "home_rating_change": -8.717078310017769,
-        "away_rating_change": 17.99022112162993
+        "home_rating_after": 1449.6380123066108,
+        "away_rating_after": 1594.6963355260227,
+        "home_rating_change": -8.718997486897933,
+        "away_rating_change": 17.990244990409792
       },
       {
         "game_id": "401910131",
@@ -19684,8 +19684,8 @@
         "home_win": 0,
         "home_score": 115,
         "away_score": 122,
-        "home_rating_after": 1549.764530024183,
-        "away_rating_after": 1595.4396216788823,
+        "home_rating_after": 1549.764597713758,
+        "away_rating_after": 1595.4396893684573,
         "home_rating_change": -7.793881554376867,
         "away_rating_change": 16.585290006782998
       },
@@ -19694,8 +19694,8 @@
         "start": "2026-12-19T00:00Z",
         "home": "Charlotte Hornets",
         "away": "Oklahoma City Thunder",
-        "home_rating": 1412.4788932308254,
-        "away_rating": 1547.6884429038867,
+        "home_rating": 1412.4789609204004,
+        "away_rating": 1547.6885105934616,
         "home_probability": 0.4323516643228283,
         "away_probability": 0.5676483356771718,
         "home_context": {
@@ -19733,8 +19733,8 @@
         "home_win": 1,
         "home_score": 121,
         "away_score": 109,
-        "home_rating_after": 1441.8130625750266,
-        "away_rating_after": 1531.6336397917119,
+        "home_rating_after": 1441.8131302646016,
+        "away_rating_after": 1531.6337074812868,
         "home_rating_change": 29.3341693442012,
         "away_rating_change": -16.054803112174795
       },
@@ -19743,8 +19743,8 @@
         "start": "2026-12-19T00:00Z",
         "home": "Washington Wizards",
         "away": "New York Knicks",
-        "home_rating": 1299.0250450068454,
-        "away_rating": 1560.410016652005,
+        "home_rating": 1299.0251126964204,
+        "away_rating": 1560.41008434158,
         "home_probability": 0.22470589811986827,
         "away_probability": 0.7752941018801317,
         "home_context": {
@@ -19782,8 +19782,8 @@
         "home_win": 1,
         "home_score": 108,
         "away_score": 105,
-        "home_rating_after": 1319.615641465509,
-        "away_rating_after": 1548.3929436788305,
+        "home_rating_after": 1319.615709155084,
+        "away_rating_after": 1548.3930113684055,
         "home_rating_change": 21.06485953837887,
         "away_rating_change": -11.542809893459207
       },
@@ -19792,8 +19792,8 @@
         "start": "2026-12-19T00:00Z",
         "home": "Toronto Raptors",
         "away": "Golden State Warriors",
-        "home_rating": 1446.3084143758006,
-        "away_rating": 1481.2315314489122,
+        "home_rating": 1446.3084820653755,
+        "away_rating": 1481.2315991384871,
         "home_probability": 0.5239523802939104,
         "away_probability": 0.47604761970608955,
         "home_context": {
@@ -19831,8 +19831,8 @@
         "home_win": 1,
         "home_score": 115,
         "away_score": 112,
-        "home_rating_after": 1459.5495761370582,
-        "away_rating_after": 1473.0712513488982,
+        "home_rating_after": 1459.5496438266332,
+        "away_rating_after": 1473.0713190384731,
         "home_rating_change": 14.055498042577256,
         "away_rating_change": -7.345943818694423
       },
@@ -19841,8 +19841,8 @@
         "start": "2026-12-19T00:30Z",
         "home": "Boston Celtics",
         "away": "Utah Jazz",
-        "home_rating": 1686.9157709347157,
-        "away_rating": 1313.8229900193874,
+        "home_rating": 1686.9158386242907,
+        "away_rating": 1313.8230577089623,
         "home_probability": 0.8593133293453221,
         "away_probability": 0.14068667065467788,
         "home_context": {
@@ -19880,8 +19880,8 @@
         "home_win": 1,
         "home_score": 144,
         "away_score": 129,
-        "home_rating_after": 1690.045771891213,
-        "away_rating_after": 1310.9042496912052,
+        "home_rating_after": 1690.045839580788,
+        "away_rating_after": 1310.9043173807802,
         "home_rating_change": 4.183964174384073,
         "away_rating_change": -1.8647771102953357
       },
@@ -19890,8 +19890,8 @@
         "start": "2026-12-19T00:30Z",
         "home": "Brooklyn Nets",
         "away": "Orlando Magic",
-        "home_rating": 1351.1692853870907,
-        "away_rating": 1562.8456931733797,
+        "home_rating": 1351.1693530766656,
+        "away_rating": 1562.8457608629546,
         "home_probability": 0.3974722073104799,
         "away_probability": 0.6025277926895201,
         "home_context": {
@@ -19929,8 +19929,8 @@
         "home_win": 0,
         "home_score": 97,
         "away_score": 101,
-        "home_rating_after": 1344.3704504126101,
-        "away_rating_after": 1572.1231514958558,
+        "home_rating_after": 1344.370518102185,
+        "away_rating_after": 1572.1232191854308,
         "home_rating_change": -5.422733424550188,
         "away_rating_change": 10.653559872406504
       },
@@ -19939,8 +19939,8 @@
         "start": "2026-12-19T00:30Z",
         "home": "Detroit Pistons",
         "away": "Cleveland Cavaliers",
-        "home_rating": 1596.459255252942,
-        "away_rating": 1472.5950498144384,
+        "home_rating": 1596.459322942517,
+        "away_rating": 1472.5951175040134,
         "home_probability": 0.5225313008096459,
         "away_probability": 0.47746869919035406,
         "home_context": {
@@ -19978,8 +19978,8 @@
         "home_win": 1,
         "home_score": 118,
         "away_score": 109,
-        "home_rating_after": 1608.4317718753257,
-        "away_rating_after": 1465.0496367705452,
+        "home_rating_after": 1608.4318395649007,
+        "away_rating_after": 1465.0497044601202,
         "home_rating_change": 13.10930794970227,
         "away_rating_change": -6.408621716574544
       },
@@ -19988,8 +19988,8 @@
         "start": "2026-12-19T01:00Z",
         "home": "Miami Heat",
         "away": "LA Clippers",
-        "home_rating": 1602.2292124203536,
-        "away_rating": 1357.0060738953055,
+        "home_rating": 1602.2292801099286,
+        "away_rating": 1357.0061415848804,
         "home_probability": 0.777449953546593,
         "away_probability": 0.22255004645340704,
         "home_context": {
@@ -20027,8 +20027,8 @@
         "home_win": 1,
         "home_score": 117,
         "away_score": 106,
-        "home_rating_after": 1606.6877275446352,
-        "away_rating_after": 1349.6362142372438,
+        "home_rating_after": 1606.6877952342104,
+        "away_rating_after": 1349.636281926819,
         "home_rating_change": 7.85345173378505,
         "away_rating_change": -3.9749230485581393
       },
@@ -20037,8 +20037,8 @@
         "start": "2026-12-19T01:00Z",
         "home": "Memphis Grizzlies",
         "away": "Houston Rockets",
-        "home_rating": 1586.7411104713992,
-        "away_rating": 1651.2255877634277,
+        "home_rating": 1586.7411781609742,
+        "away_rating": 1651.2256554530027,
         "home_probability": 0.3061919209746038,
         "away_probability": 0.6938080790253962,
         "home_context": {
@@ -20076,8 +20076,8 @@
         "home_win": 0,
         "home_score": 104,
         "away_score": 131,
-        "home_rating_after": 1574.5474671661302,
-        "away_rating_after": 1675.3458404694043,
+        "home_rating_after": 1574.5475348557052,
+        "away_rating_after": 1675.3459081589792,
         "home_rating_change": -10.630726525058208,
         "away_rating_change": 25.683169486187353
       },
@@ -20086,8 +20086,8 @@
         "start": "2026-12-19T01:00Z",
         "home": "Milwaukee Bucks",
         "away": "Phoenix Suns",
-        "home_rating": 1304.3795879956142,
-        "away_rating": 1499.1606194281494,
+        "home_rating": 1304.3796556851892,
+        "away_rating": 1499.1606871177244,
         "home_probability": 0.3284817877941018,
         "away_probability": 0.6715182122058982,
         "home_context": {
@@ -20125,8 +20125,8 @@
         "home_win": 0,
         "home_score": 113,
         "away_score": 119,
-        "home_rating_after": 1296.5994315994508,
-        "away_rating_after": 1506.9113880011519,
+        "home_rating_after": 1296.5994992890257,
+        "away_rating_after": 1506.9114556907268,
         "home_rating_change": -5.67965236734085,
         "away_rating_change": 9.85127260182503
       },
@@ -20135,8 +20135,8 @@
         "start": "2026-12-19T01:00Z",
         "home": "Minnesota Timberwolves",
         "away": "Los Angeles Lakers",
-        "home_rating": 1647.5347002477904,
-        "away_rating": 1644.09953449112,
+        "home_rating": 1647.5347679373654,
+        "away_rating": 1644.099602180695,
         "home_probability": 0.4727403619835106,
         "away_probability": 0.5272596380164893,
         "home_context": {
@@ -20174,8 +20174,8 @@
         "home_win": 0,
         "home_score": 116,
         "away_score": 131,
-        "home_rating_after": 1631.9906176778215,
-        "away_rating_after": 1674.2779510019127,
+        "home_rating_after": 1631.9906853673967,
+        "away_rating_after": 1674.278018691488,
         "home_rating_change": -12.863286199126378,
         "away_rating_change": 32.85921288163513
       },
@@ -20184,8 +20184,8 @@
         "start": "2026-12-19T01:00Z",
         "home": "New Orleans Pelicans",
         "away": "Sacramento Kings",
-        "home_rating": 1326.011041569243,
-        "away_rating": 1211.1699950689797,
+        "home_rating": 1326.011109258818,
+        "away_rating": 1211.1700627585546,
         "home_probability": 0.6483389228184722,
         "away_probability": 0.35166107718152784,
         "home_context": {
@@ -20223,18 +20223,18 @@
         "home_win": 0,
         "home_score": 112,
         "away_score": 123,
-        "home_rating_after": 1303.3085025267226,
-        "away_rating_after": 1241.4501185220315,
-        "home_rating_change": -20.453048576751826,
-        "away_rating_change": 32.52961391882036
+        "home_rating_after": 1303.3085702162978,
+        "away_rating_after": 1241.4501862116067,
+        "home_rating_change": -20.4530485767516,
+        "away_rating_change": 32.52961391882059
       },
       {
         "game_id": "401910144",
         "start": "2026-12-19T01:00Z",
         "home": "San Antonio Spurs",
         "away": "Chicago Bulls",
-        "home_rating": 1728.05182436991,
-        "away_rating": 1447.8015890410497,
+        "home_rating": 1728.051892059485,
+        "away_rating": 1447.8016567306247,
         "home_probability": 0.7985574799720923,
         "away_probability": 0.20144252002790775,
         "home_context": {
@@ -20272,20 +20272,20 @@
         "home_win": 0,
         "home_score": 107,
         "away_score": 111,
-        "home_rating_after": 1707.3606903020404,
-        "away_rating_after": 1479.014915691181,
-        "home_rating_change": -17.157678576750868,
-        "away_rating_change": 34.74678214124992
+        "home_rating_after": 1707.3607579916154,
+        "away_rating_after": 1479.014983380756,
+        "home_rating_change": -17.157678576751096,
+        "away_rating_change": 34.746782141249696
       },
       {
         "game_id": "401910145",
         "start": "2026-12-19T23:00Z",
         "home": "Charlotte Hornets",
         "away": "Portland Trail Blazers",
-        "home_rating": 1438.1256878934626,
-        "away_rating": 1590.2206950226634,
-        "home_probability": 0.3365459545788859,
-        "away_probability": 0.6634540454211141,
+        "home_rating": 1438.1257555830375,
+        "away_rating": 1590.2207188914433,
+        "home_probability": 0.33654599350770464,
+        "away_probability": 0.6634540064922954,
         "home_context": {
           "rest": 0,
           "travel": 0.0,
@@ -20301,8 +20301,8 @@
         "home_sos": 0.5656943384521352,
         "away_sos": 0.40029058199247297,
         "model_version": "1.0.0",
-        "base_home_probability": 0.31451694944200087,
-        "base_away_probability": 0.6854830505579992,
+        "base_home_probability": 0.3145169931810698,
+        "base_away_probability": 0.6854830068189302,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -20321,18 +20321,18 @@
         "home_win": 0,
         "home_score": 108,
         "away_score": 119,
-        "home_rating_after": 1430.4759361763163,
-        "away_rating_after": 1605.8478574667513,
-        "home_rating_change": -7.649751717146273,
-        "away_rating_change": 15.627162444087844
+        "home_rating_after": 1430.47600275569,
+        "away_rating_after": 1605.847884853485,
+        "home_rating_change": -7.649752827347584,
+        "away_rating_change": 15.627165962041772
       },
       {
         "game_id": "401910146",
         "start": "2026-12-20T00:00Z",
         "home": "Atlanta Hawks",
         "away": "Orlando Magic",
-        "home_rating": 1591.277983917603,
-        "away_rating": 1569.5244305147874,
+        "home_rating": 1591.278051607178,
+        "away_rating": 1569.5244982043623,
         "home_probability": 0.5506780299869153,
         "away_probability": 0.4493219700130847,
         "home_context": {
@@ -20370,8 +20370,8 @@
         "home_win": 1,
         "home_score": 99,
         "away_score": 91,
-        "home_rating_after": 1611.5833311273338,
-        "away_rating_after": 1560.1020471610811,
+        "home_rating_after": 1611.5833987309177,
+        "away_rating_after": 1560.102114764665,
         "home_rating_change": 20.59025473569295,
         "away_rating_change": -9.137475827744083
       },
@@ -20380,8 +20380,8 @@
         "start": "2026-12-20T01:00Z",
         "home": "Dallas Mavericks",
         "away": "Chicago Bulls",
-        "home_rating": 1500.6033740636865,
-        "away_rating": 1479.014915691181,
+        "home_rating": 1500.6034417532614,
+        "away_rating": 1479.014983380756,
         "home_probability": 0.6395443595047641,
         "away_probability": 0.36045564049523593,
         "home_context": {
@@ -20419,8 +20419,8 @@
         "home_win": 1,
         "home_score": 128,
         "away_score": 107,
-        "home_rating_after": 1519.378531875244,
-        "away_rating_after": 1468.902778547006,
+        "home_rating_after": 1519.378599478828,
+        "away_rating_after": 1468.9028461505898,
         "home_rating_change": 19.469093155660858,
         "away_rating_change": -9.418201800071756
       },
@@ -20429,10 +20429,10 @@
         "start": "2026-12-20T02:00Z",
         "home": "Denver Nuggets",
         "away": "Los Angeles Lakers",
-        "home_rating": 1545.6028922629037,
-        "away_rating": 1673.511249850137,
-        "home_probability": 0.6267872983600353,
-        "away_probability": 0.3732127016399647,
+        "home_rating": 1545.6029599524786,
+        "away_rating": 1673.5113175397119,
+        "home_probability": 0.6270811608924588,
+        "away_probability": 0.3729188391075412,
         "home_context": {
           "rest": 1,
           "travel": 0.0,
@@ -20468,8 +20468,8 @@
         "home_win": 0,
         "home_score": 106,
         "away_score": 114,
-        "home_rating_after": 1534.0692302701148,
-        "away_rating_after": 1697.2109302826452,
+        "home_rating_after": 1534.0692978736986,
+        "away_rating_after": 1697.210997886229,
         "home_rating_change": -10.480766243128983,
         "away_rating_change": 24.75257618216824
       },
@@ -20478,8 +20478,8 @@
         "start": "2026-12-20T20:00Z",
         "home": "Brooklyn Nets",
         "away": "Washington Wizards",
-        "home_rating": 1340.2091261840587,
-        "away_rating": 1314.7057367380664,
+        "home_rating": 1340.2091937876426,
+        "away_rating": 1314.7058043416503,
         "home_probability": 0.6813702393437169,
         "away_probability": 0.3186297606562831,
         "home_context": {
@@ -20517,18 +20517,18 @@
         "home_win": 1,
         "home_score": 105,
         "away_score": 102,
-        "home_rating_after": 1353.2813363641492,
-        "away_rating_after": 1307.0151990187153,
-        "home_rating_change": 13.072210180090451,
-        "away_rating_change": -7.690537719351141
+        "home_rating_after": 1353.2813701354726,
+        "away_rating_after": 1307.0171504676957,
+        "home_rating_change": 13.072176347830009,
+        "away_rating_change": -7.688653873954536
       },
       {
         "game_id": "401910150",
         "start": "2026-12-20T20:30Z",
         "home": "Toronto Raptors",
         "away": "Houston Rockets",
-        "home_rating": 1454.8792983461828,
-        "away_rating": 1671.7221034894646,
+        "home_rating": 1454.8793659497667,
+        "away_rating": 1671.7221710930485,
         "home_probability": 0.14203881293181048,
         "away_probability": 0.8579611870681896,
         "home_context": {
@@ -20566,18 +20566,18 @@
         "home_win": 1,
         "home_score": 108,
         "away_score": 106,
-        "home_rating_after": 1472.4386398277193,
-        "away_rating_after": 1662.5002728617087,
-        "home_rating_change": 17.75154406941988,
-        "away_rating_change": -9.029628039872478
+        "home_rating_after": 1472.438587172348,
+        "away_rating_after": 1662.5002709085265,
+        "home_rating_change": 17.75148988236242,
+        "away_rating_change": -9.029631524740807
       },
       {
         "game_id": "401910151",
         "start": "2026-12-20T21:00Z",
         "home": "Memphis Grizzlies",
         "away": "Phoenix Suns",
-        "home_rating": 1570.9237301861906,
-        "away_rating": 1503.4366374581582,
+        "home_rating": 1570.9237977897744,
+        "away_rating": 1503.436705061742,
         "home_probability": 0.6250932974166978,
         "away_probability": 0.37490670258330216,
         "home_context": {
@@ -20615,18 +20615,18 @@
         "home_win": 0,
         "home_score": 96,
         "away_score": 105,
-        "home_rating_after": 1555.8225159355127,
-        "away_rating_after": 1532.006358722356,
-        "home_rating_change": -14.59751466173907,
-        "away_rating_change": 29.073420853136668
+        "home_rating_after": 1555.8225195269104,
+        "away_rating_after": 1532.0063623137537,
+        "home_rating_change": -14.597514661739297,
+        "away_rating_change": 29.07342085313644
       },
       {
         "game_id": "401910152",
         "start": "2026-12-20T23:00Z",
         "home": "Cleveland Cavaliers",
         "away": "Utah Jazz",
-        "home_rating": 1460.7014973117134,
-        "away_rating": 1306.3168000097617,
+        "home_rating": 1460.7015649152972,
+        "away_rating": 1306.3168676133455,
         "home_probability": 0.7251464179630499,
         "away_probability": 0.2748535820369501,
         "home_context": {
@@ -20664,8 +20664,8 @@
         "home_win": 1,
         "home_score": 119,
         "away_score": 115,
-        "home_rating_after": 1468.8552603737758,
-        "away_rating_after": 1299.9939484800293,
+        "home_rating_after": 1468.8556411132583,
+        "away_rating_after": 1299.9943292195119,
         "home_rating_change": 9.264750933722553,
         "away_rating_change": -5.211863658072161
       },
@@ -20674,8 +20674,8 @@
         "start": "2026-12-20T23:00Z",
         "home": "Miami Heat",
         "away": "Sacramento Kings",
-        "home_rating": 1604.4969420269917,
-        "away_rating": 1238.4066738841118,
+        "home_rating": 1604.4970096305756,
+        "away_rating": 1238.4067414876956,
         "home_probability": 0.8604194925129823,
         "away_probability": 0.13958050748701767,
         "home_context": {
@@ -20713,18 +20713,18 @@
         "home_win": 1,
         "home_score": 119,
         "away_score": 107,
-        "home_rating_after": 1608.4542525727268,
-        "away_rating_after": 1234.9361365859147,
-        "home_rating_change": 4.978006784366471,
-        "away_rating_change": -2.4498410595656424
+        "home_rating_after": 1608.454630526463,
+        "away_rating_after": 1234.9252056686,
+        "home_rating_change": 4.978381146705033,
+        "away_rating_change": -2.4607755682779953
       },
       {
         "game_id": "401910154",
         "start": "2026-12-21T00:00Z",
         "home": "Atlanta Hawks",
         "away": "Oklahoma City Thunder",
-        "home_rating": 1609.6939669853227,
-        "away_rating": 1525.3629656240334,
+        "home_rating": 1609.6939705767204,
+        "away_rating": 1525.3629692154311,
         "home_probability": 0.5670203163403673,
         "away_probability": 0.4329796836596327,
         "home_context": {
@@ -20762,8 +20762,8 @@
         "home_win": 0,
         "home_score": 110,
         "away_score": 120,
-        "home_rating_after": 1596.2671815803606,
-        "away_rating_after": 1551.89588704486,
+        "home_rating_after": 1596.2675623198431,
+        "away_rating_after": 1551.8962677843426,
         "home_rating_change": -13.191747797803146,
         "away_rating_change": 26.767959027985626
       },
@@ -20772,8 +20772,8 @@
         "start": "2026-12-21T00:00Z",
         "home": "New Orleans Pelicans",
         "away": "San Antonio Spurs",
-        "home_rating": 1299.2443616501714,
-        "away_rating": 1704.777390815926,
+        "home_rating": 1299.244365241569,
+        "away_rating": 1704.7773944073238,
         "home_probability": 0.18193433447731697,
         "away_probability": 0.818065665522683,
         "home_context": {
@@ -20811,8 +20811,8 @@
         "home_win": 0,
         "home_score": 96,
         "away_score": 109,
-        "home_rating_after": 1295.7052422672707,
-        "away_rating_after": 1710.2606953547895,
+        "home_rating_after": 1295.7056230067533,
+        "away_rating_after": 1710.261076094272,
         "home_rating_change": -2.819217088949472,
         "away_rating_change": 6.203206832814658
       },
@@ -20821,8 +20821,8 @@
         "start": "2026-12-21T01:00Z",
         "home": "Boston Celtics",
         "away": "Detroit Pistons",
-        "home_rating": 1684.437625971138,
-        "away_rating": 1603.0629361778624,
+        "home_rating": 1684.4376295625357,
+        "away_rating": 1603.06293976926,
         "home_probability": 0.7108306623826445,
         "away_probability": 0.2891693376173555,
         "home_context": {
@@ -20860,8 +20860,8 @@
         "home_win": 1,
         "home_score": 118,
         "away_score": 115,
-        "home_rating_after": 1693.7705617681672,
-        "away_rating_after": 1597.4662895938086,
+        "home_rating_after": 1693.7709425076498,
+        "away_rating_after": 1597.4666703332912,
         "home_rating_change": 10.48114540575989,
         "away_rating_change": -4.448436975323148
       },
@@ -20870,8 +20870,8 @@
         "start": "2026-12-21T01:00Z",
         "home": "Milwaukee Bucks",
         "away": "Golden State Warriors",
-        "home_rating": 1292.1039848178257,
-        "away_rating": 1467.3802773193913,
+        "home_rating": 1292.1039884092233,
+        "away_rating": 1467.380280910789,
         "home_probability": 0.5507834105195394,
         "away_probability": 0.4492165894804606,
         "home_context": {
@@ -20909,8 +20909,8 @@
         "home_win": 0,
         "home_score": 101,
         "away_score": 116,
-        "home_rating_after": 1281.4347372705759,
-        "away_rating_after": 1484.976621795564,
+        "home_rating_after": 1281.4351180100584,
+        "away_rating_after": 1484.9770025350465,
         "home_rating_change": -9.82848847673199,
         "away_rating_change": 18.437103546690423
       },
@@ -20919,10 +20919,10 @@
         "start": "2026-12-21T03:00Z",
         "home": "LA Clippers",
         "away": "Indiana Pacers",
-        "home_rating": 1346.424732480969,
-        "away_rating": 1442.5810153627972,
-        "home_probability": 0.5140053750336665,
-        "away_probability": 0.4859946249663335,
+        "home_rating": 1346.4247360723666,
+        "away_rating": 1442.5790320877397,
+        "home_probability": 0.5140073497444375,
+        "away_probability": 0.4859926502555625,
         "home_context": {
           "rest": 1,
           "travel": 3767.4620092131713,
@@ -20938,8 +20938,8 @@
         "home_sos": 0.4492213407149756,
         "away_sos": 0.3257304785808679,
         "model_version": "1.0.0",
-        "base_home_probability": 0.41125206579265045,
-        "base_away_probability": 0.5887479342073496,
+        "base_home_probability": 0.41125429297107235,
+        "base_away_probability": 0.5887457070289277,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -20958,20 +20958,20 @@
         "home_win": 0,
         "home_score": 124,
         "away_score": 132,
-        "home_rating_after": 1335.5827061786451,
-        "away_rating_after": 1458.6909736331652,
-        "home_rating_change": -9.478362821077553,
-        "away_rating_change": 17.473621751614246
+        "home_rating_after": 1335.5830299073223,
+        "away_rating_after": 1458.689626848976,
+        "home_rating_change": -9.478419831883002,
+        "away_rating_change": 17.47388109439771
       },
       {
         "game_id": "401910159",
         "start": "2026-12-22T00:00Z",
         "home": "Charlotte Hornets",
         "away": "Philadelphia 76ers",
-        "home_rating": 1426.528335773113,
-        "away_rating": 1561.567140424822,
-        "home_probability": 0.4356562321839126,
-        "away_probability": 0.5643437678160874,
+        "home_rating": 1426.528708262243,
+        "away_rating": 1561.5675139381622,
+        "home_probability": 0.43565623118204,
+        "away_probability": 0.56434376881796,
         "home_context": {
           "rest": 1,
           "travel": 0.0,
@@ -20987,8 +20987,8 @@
         "home_sos": 0.6096413185222179,
         "away_sos": 0.3940437935154287,
         "model_version": "1.0.0",
-        "base_home_probability": 0.32907616341279333,
-        "base_away_probability": 0.6709238365872067,
+        "base_home_probability": 0.3290761623658885,
+        "base_away_probability": 0.6709238376341116,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -21007,18 +21007,18 @@
         "home_win": 1,
         "home_score": 107,
         "away_score": 96,
-        "home_rating_after": 1458.458304668299,
-        "away_rating_after": 1543.8538880923606,
-        "home_rating_change": 32.452474071333654,
-        "away_rating_change": -17.19074715631359
+        "home_rating_after": 1458.4586637210157,
+        "away_rating_after": 1543.8542480918245,
+        "home_rating_change": 32.4524741219725,
+        "away_rating_change": -17.190747183137773
       },
       {
         "game_id": "401910160",
         "start": "2026-12-22T00:00Z",
         "home": "Cleveland Cavaliers",
         "away": "New York Knicks",
-        "home_rating": 1467.4410895378837,
-        "away_rating": 1540.8131342697054,
+        "home_rating": 1467.441463051224,
+        "away_rating": 1540.8135077830457,
         "home_probability": 0.47755357609220184,
         "away_probability": 0.5224464239077982,
         "home_context": {
@@ -21056,20 +21056,20 @@
         "home_win": 1,
         "home_score": 107,
         "away_score": 100,
-        "home_rating_after": 1492.1196815575215,
-        "away_rating_after": 1528.0320561460162,
-        "home_rating_change": 24.67859201963779,
-        "away_rating_change": -12.781078123689213
+        "home_rating_after": 1492.120055070862,
+        "away_rating_after": 1528.0324296593567,
+        "home_rating_change": 24.678592019638018,
+        "away_rating_change": -12.781078123688985
       },
       {
         "game_id": "401910161",
         "start": "2026-12-22T00:00Z",
         "home": "Orlando Magic",
         "away": "Sacramento Kings",
-        "home_rating": 1556.563474576019,
-        "away_rating": 1233.3772197758924,
-        "home_probability": 0.7604460167874003,
-        "away_probability": 0.23955398321259969,
+        "home_rating": 1556.5638480893592,
+        "away_rating": 1233.3662816324354,
+        "home_probability": 0.760454215178916,
+        "away_probability": 0.23954578482108402,
         "home_context": {
           "rest": 1,
           "travel": 646.1958753283099,
@@ -21085,8 +21085,8 @@
         "home_sos": 0.3037819350195756,
         "away_sos": 0.5069196111820633,
         "model_version": "1.0.0",
-        "base_home_probability": 0.875433864860841,
-        "base_away_probability": 0.12456613513915904,
+        "base_home_probability": 0.8754395755629087,
+        "base_away_probability": 0.12456042443709126,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -21105,20 +21105,20 @@
         "home_win": 1,
         "home_score": 136,
         "away_score": 103,
-        "home_rating_after": 1562.0908223881195,
-        "away_rating_after": 1229.7326805788377,
-        "home_rating_change": 5.952259022670205,
-        "away_rating_change": -3.2196279864849657
+        "home_rating_after": 1562.0909050604707,
+        "away_rating_after": 1229.7224109138351,
+        "home_rating_change": 5.951968181680968,
+        "away_rating_change": -3.218959508030821
       },
       {
         "game_id": "401910162",
         "start": "2026-12-22T00:30Z",
         "home": "Brooklyn Nets",
         "away": "Portland Trail Blazers",
-        "home_rating": 1350.8036342703501,
-        "away_rating": 1601.900257063548,
-        "home_probability": 0.22505735720928527,
-        "away_probability": 0.7749426427907147,
+        "home_rating": 1350.8040400233276,
+        "away_rating": 1601.9005903600382,
+        "home_probability": 0.22501297478704801,
+        "away_probability": 0.774987025212952,
         "home_context": {
           "rest": 0,
           "travel": 0.0,
@@ -21134,8 +21134,8 @@
         "home_sos": 0.5729460163282962,
         "away_sos": 0.4069922268128608,
         "model_version": "1.0.0",
-        "base_home_probability": 0.22593854769061816,
-        "base_away_probability": 0.7740614523093818,
+        "base_home_probability": 0.2259386063573071,
+        "base_away_probability": 0.7740613936426929,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -21154,20 +21154,20 @@
         "home_win": 1,
         "home_score": 112,
         "away_score": 95,
-        "home_rating_after": 1387.206030119212,
-        "away_rating_after": 1581.07935357507,
-        "home_rating_change": 37.46996270054615,
-        "away_rating_change": -19.753336636793847
+        "home_rating_after": 1387.2064162737295,
+        "away_rating_after": 1581.0796766329986,
+        "home_rating_change": 37.46995658998867,
+        "away_rating_change": -19.753333387452813
       },
       {
         "game_id": "401910163",
         "start": "2026-12-22T00:30Z",
         "home": "Miami Heat",
         "away": "Chicago Bulls",
-        "home_rating": 1606.8953357627045,
-        "away_rating": 1465.7231663675004,
-        "home_probability": 0.7496104667221508,
-        "away_probability": 0.2503895332778492,
+        "home_rating": 1606.8957064902984,
+        "away_rating": 1465.7235398808407,
+        "home_probability": 0.7496104646418356,
+        "away_probability": 0.25038953535816444,
         "home_context": {
           "rest": 0,
           "travel": 0.0,
@@ -21183,8 +21183,8 @@
         "home_sos": 0.4622005995575835,
         "away_sos": 0.598636767925561,
         "model_version": "1.0.0",
-        "base_home_probability": 0.6765099917786856,
-        "base_away_probability": 0.32349000822131435,
+        "base_home_probability": 0.6765099889562428,
+        "base_away_probability": 0.3234900110437572,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -21203,18 +21203,18 @@
         "home_win": 1,
         "home_score": 128,
         "away_score": 122,
-        "home_rating_after": 1615.804576761552,
-        "away_rating_after": 1459.191523189109,
-        "home_rating_change": 10.60954449566566,
-        "away_rating_change": -4.831339681573354
+        "home_rating_after": 1615.8049344023734,
+        "away_rating_after": 1459.1918832674633,
+        "home_rating_change": 10.60954479460952,
+        "away_rating_change": -4.831339730842956
       },
       {
         "game_id": "401910164",
         "start": "2026-12-22T01:00Z",
         "home": "Minnesota Timberwolves",
         "away": "Phoenix Suns",
-        "home_rating": 1626.9914085968803,
-        "away_rating": 1530.357150279305,
+        "home_rating": 1626.9917821102206,
+        "away_rating": 1530.3575237926452,
         "home_probability": 0.6677473067873916,
         "away_probability": 0.3322526932126084,
         "home_context": {
@@ -21252,8 +21252,8 @@
         "home_win": 0,
         "home_score": 113,
         "away_score": 119,
-        "home_rating_after": 1609.175026014662,
-        "away_rating_after": 1561.2216561075622,
+        "home_rating_after": 1609.1758677316284,
+        "away_rating_after": 1561.2224978245285,
         "home_rating_change": -15.637417759844993,
         "away_rating_change": 33.043470650630525
       },
@@ -21262,8 +21262,8 @@
         "start": "2026-12-22T01:00Z",
         "home": "New Orleans Pelicans",
         "away": "Memphis Grizzlies",
-        "home_rating": 1294.8967928947375,
-        "away_rating": 1554.1733074924616,
+        "home_rating": 1294.8971664080777,
+        "away_rating": 1554.1736810058019,
         "home_probability": 0.2792404715828219,
         "away_probability": 0.7207595284171782,
         "home_context": {
@@ -21301,18 +21301,18 @@
         "home_win": 0,
         "home_score": 90,
         "away_score": 102,
-        "home_rating_after": 1287.3169127698645,
-        "away_rating_after": 1563.0084778111473,
-        "home_rating_change": -5.588022630451633,
-        "away_rating_change": 10.827027813106952
+        "home_rating_after": 1287.3177482440105,
+        "away_rating_after": 1562.994877823156,
+        "home_rating_change": -5.587547275012639,
+        "away_rating_change": 10.813067706408674
       },
       {
         "game_id": "401910166",
         "start": "2026-12-22T01:00Z",
         "home": "San Antonio Spurs",
         "away": "Milwaukee Bucks",
-        "home_rating": 1709.4522459822563,
-        "away_rating": 1280.9337384362555,
+        "home_rating": 1709.4526194955965,
+        "away_rating": 1280.9341119495957,
         "home_probability": 0.8384548357112357,
         "away_probability": 0.1615451642887643,
         "home_context": {
@@ -21350,8 +21350,8 @@
         "home_win": 1,
         "home_score": 118,
         "away_score": 103,
-        "home_rating_after": 1712.00309221252,
-        "away_rating_after": 1276.9548634158582,
+        "home_rating_after": 1712.003452331227,
+        "away_rating_after": 1276.9552235345652,
         "home_rating_change": 4.4575141847280975,
         "away_rating_change": -2.0722070659328438
       },
@@ -21360,10 +21360,10 @@
         "start": "2026-12-22T03:00Z",
         "home": "Los Angeles Lakers",
         "away": "Indiana Pacers",
-        "home_rating": 1694.5410256009627,
-        "away_rating": 1458.6909736331652,
-        "home_probability": 0.8627913230643081,
-        "away_probability": 0.13720867693569194,
+        "home_rating": 1694.541399114303,
+        "away_rating": 1458.689626848976,
+        "home_probability": 0.8626433274831298,
+        "away_probability": 0.13735667251687023,
         "home_context": {
           "rest": 1,
           "travel": 1335.9479951973458,
@@ -21379,8 +21379,8 @@
         "home_sos": 0.4587322120635425,
         "away_sos": 0.6590467701262931,
         "model_version": "1.0.0",
-        "base_home_probability": 0.8006217707288162,
-        "base_away_probability": 0.19937822927118376,
+        "base_home_probability": 0.8006230420525223,
+        "base_away_probability": 0.19937695794747767,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -21399,20 +21399,20 @@
         "home_win": 1,
         "home_score": 109,
         "away_score": 108,
-        "home_rating_after": 1695.9372441709445,
-        "away_rating_after": 1454.089105294723,
-        "home_rating_change": 4.196828138454521,
-        "away_rating_change": -1.801258769969536
+        "home_rating_after": 1695.9380586421526,
+        "away_rating_after": 1454.088252262668,
+        "home_rating_change": 4.196800892696274,
+        "away_rating_change": -1.8012332214614162
       },
       {
         "game_id": "401910168",
         "start": "2026-12-22T03:30Z",
         "home": "LA Clippers",
         "away": "Denver Nuggets",
-        "home_rating": 1335.5827061786451,
-        "away_rating": 1531.3993255884322,
-        "home_probability": 0.26302074108030443,
-        "away_probability": 0.7369792589196955,
+        "home_rating": 1335.5830299073223,
+        "away_rating": 1531.3996991017725,
+        "home_probability": 0.26302070268513805,
+        "away_probability": 0.7369792973148619,
         "home_context": {
           "rest": 0,
           "travel": 0.0,
@@ -21428,8 +21428,8 @@
         "home_sos": 0.5236779376691779,
         "away_sos": 0.320234187963764,
         "model_version": "1.0.0",
-        "base_home_probability": 0.3029028295060397,
-        "base_away_probability": 0.6970971704939604,
+        "base_home_probability": 0.3029027808383542,
+        "base_away_probability": 0.6970972191616458,
         "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
         "injury_coverage": {
           "home": "submitted",
@@ -21448,15 +21448,15 @@
         "home_win": 0,
         "home_score": 88,
         "away_score": 126,
-        "home_rating_after": 1325.162858165837,
-        "away_rating_after": 1542.55122322235,
-        "home_rating_change": -7.533682395461028,
-        "away_rating_change": 14.03806325126493
+        "home_rating_after": 1325.1636513692001,
+        "away_rating_after": 1542.5520627444234,
+        "home_rating_change": -7.533681185017031,
+        "away_rating_change": 14.038060995756041
       }
     ],
     "replay_policy": "current-method-v1"
   },
-  "input_sha256": "f4268b093034689e9d29be63f23317e5b388492fbf546ac759e556b890235c9b",
-  "source_result_sha256": "b7e51e6b860fab6886745bc4cb981a39388a2d4bc3d40639c90748a14f1dafb2",
+  "input_sha256": "d3e7730a511a1e482a8a0d33410374a9348c5a691c1f15ba852ea468d47c2d0c",
+  "source_result_sha256": "196c02695316f7d322504685495958fe0cf9a0505d4eef1432ba98d0d1beb5ea",
   "provenance": "Current-method retrospective reconstruction; original issued forecasts and chronological backtests remain separate."
 }
