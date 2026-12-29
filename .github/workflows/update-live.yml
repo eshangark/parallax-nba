@@ -150,3 +150,17 @@ jobs:
     permissions:
       contents: write
     uses: ./.github/workflows/paper.yml
+
+  indexnow:
+    needs: [collect, deploy]
+    if: ${{ !cancelled() && needs.deploy.result == 'success' && (github.event_name == 'push' || needs.collect.outputs.source != github.sha) }}
+    permissions: {}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Notify IndexNow
+        run: |
+          key=929df73595780e28904d3350120313ec
+          test "$(curl -fsS --max-time 15 --retry 3 --retry-all-errors "https://eshangark.com/$key.txt")" = "$key"
+          curl -fsS --max-time 20 --retry 2 --write-out 'IndexNow HTTP %{http_code}\n' \
+            "https://api.indexnow.org/indexnow?url=https%3A%2F%2Feshangark.com%2Fparallax-nba%2F&key=$key"
