@@ -4,7 +4,7 @@
 
 Parallax NBA combines a mathematical model for NBA game predictions with a dashboard for understanding probabilities, evaluating historical performance and making informed betting decisions. This project is adapted from work developed for the Wharton Data Science Competition.
 
-[Open Parallax NBA](https://eshangark.github.io/parallax-nba/) · [Data update and deployment status](https://github.com/eshangark/parallax-nba/actions/workflows/update-live.yml) · [Technical paper](paper/main.pdf) · [LaTeX source](paper/main.tex)
+[Open Parallax NBA](https://eshangark.com/parallax-nba/) · [Data update and deployment status](https://github.com/eshangark/parallax-nba/actions/workflows/update-live.yml) · [Technical paper](paper/main.pdf) · [LaTeX source](paper/main.tex)
 
 The Astro V1 dashboard presents dated matchups, team Elo histories, calibration and scorecards, and a pregame contract calculator. GitHub Pages serves the dashboard from a verified source revision.
 
@@ -195,3 +195,7 @@ Original project code and documentation use the [MIT License](LICENSE). Provider
 ## Validation
 
 Run `python -m unittest discover -s tests -v` and `python scripts/audit_comparisons.py` from the project root. Run the [browser suite](web/README.md) after building the site. The local comparison audit checks identical game sets, teams, outcomes, cutoffs, eligibility and source identifiers. The website uses the active forecast bundle only. The source ledger and comparison records are retained for local reproducibility.
+
+---
+
+[Eshan Garkhedkar](https://eshangark.com/)
