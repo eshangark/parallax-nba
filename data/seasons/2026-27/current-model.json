@@ -26,10 +26,10 @@
     },
     "evaluation_role": "post_fit_replay",
     "metrics": {
-      "games": 321,
-      "log_loss": 0.6491598740456088,
-      "brier_score": 0.2280084280544993,
-      "winner_accuracy": 0.6137071651090342,
+      "games": 325,
+      "log_loss": 0.6491983674717547,
+      "brier_score": 0.22804610888195082,
+      "winner_accuracy": 0.6153846153846154,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
         {
@@ -70,30 +70,30 @@
         {
           "lower": 0.5,
           "upper": 0.6,
-          "games": 48,
-          "mean_probability": 0.5490120985646555,
-          "observed_home_win_rate": 0.4166666666666667
+          "games": 49,
+          "mean_probability": 0.5482323825811322,
+          "observed_home_win_rate": 0.42857142857142855
         },
         {
           "lower": 0.6,
           "upper": 0.7,
-          "games": 48,
-          "mean_probability": 0.6458128615396914,
-          "observed_home_win_rate": 0.5833333333333334
+          "games": 49,
+          "mean_probability": 0.6464871948027695,
+          "observed_home_win_rate": 0.5918367346938775
         },
         {
           "lower": 0.7,
           "upper": 0.8,
-          "games": 43,
-          "mean_probability": 0.741824900403579,
-          "observed_home_win_rate": 0.6046511627906976
+          "games": 44,
+          "mean_probability": 0.7418167325334856,
+          "observed_home_win_rate": 0.5909090909090909
         },
         {
           "lower": 0.8,
           "upper": 0.9,
-          "games": 34,
-          "mean_probability": 0.8419053601609158,
-          "observed_home_win_rate": 0.8823529411764706
+          "games": 35,
+          "mean_probability": 0.8413062185321206,
+          "observed_home_win_rate": 0.8857142857142857
         },
         {
           "lower": 0.9,
@@ -105,10 +105,10 @@
       ]
     },
     "metrics_all_issued": {
-      "games": 477,
-      "log_loss": 0.6368066548054568,
-      "brier_score": 0.22287874138650846,
-      "winner_accuracy": 0.6268343815513627,
+      "games": 481,
+      "log_loss": 0.6369353933511076,
+      "brier_score": 0.2229468599220463,
+      "winner_accuracy": 0.6278586278586279,
       "tie_policy": "pick home when probability equals 0.5",
       "calibration": [
         {
@@ -149,30 +149,30 @@
         {
           "lower": 0.5,
           "upper": 0.6,
-          "games": 69,
-          "mean_probability": 0.5464112172927332,
-          "observed_home_win_rate": 0.463768115942029
+          "games": 70,
+          "mean_probability": 0.5459025715510086,
+          "observed_home_win_rate": 0.4714285714285714
         },
         {
           "lower": 0.6,
           "upper": 0.7,
-          "games": 76,
-          "mean_probability": 0.6502493986463151,
-          "observed_home_win_rate": 0.5789473684210527
+          "games": 77,
+          "mean_probability": 0.6506209024487074,
+          "observed_home_win_rate": 0.5844155844155844
         },
         {
           "lower": 0.7,
           "upper": 0.8,
-          "games": 64,
-          "mean_probability": 0.7426393644483917,
-          "observed_home_win_rate": 0.640625
+          "games": 65,
+          "mean_probability": 0.7426213052125622,
+          "observed_home_win_rate": 0.6307692307692307
         },
         {
           "lower": 0.8,
           "upper": 0.9,
-          "games": 46,
-          "mean_probability": 0.8429791912198402,
-          "observed_home_win_rate": 0.8913043478260869
+          "games": 47,
+          "mean_probability": 0.8425101744524625,
+          "observed_home_win_rate": 0.8936170212765957
         },
         {
           "lower": 0.9,
@@ -188,210 +188,210 @@
       {
         "team_id": "24",
         "team": "San Antonio Spurs",
-        "elo": 1726.6521061345625,
+        "elo": 1725.7146317458985,
         "games": 34,
         "wins": 28
       },
       {
         "team_id": "2",
         "team": "Boston Celtics",
-        "elo": 1703.386835279763,
-        "games": 31,
-        "wins": 23
+        "elo": 1710.7983058875104,
+        "games": 32,
+        "wins": 24
       },
       {
         "team_id": "13",
         "team": "Los Angeles Lakers",
-        "elo": 1665.12666486921,
+        "elo": 1664.189190480546,
         "games": 32,
         "wins": 24
       },
       {
         "team_id": "10",
         "team": "Houston Rockets",
-        "elo": 1645.2829704150274,
+        "elo": 1644.3454960263634,
         "games": 31,
         "wins": 22
       },
       {
         "team_id": "8",
         "team": "Detroit Pistons",
-        "elo": 1626.8762736076767,
+        "elo": 1625.9387992190127,
         "games": 32,
         "wins": 19
       },
       {
+        "team_id": "16",
+        "team": "Minnesota Timberwolves",
+        "elo": 1606.4972998856394,
+        "games": 34,
+        "wins": 22
+      },
+      {
         "team_id": "25",
         "team": "Oklahoma City Thunder",
-        "elo": 1603.6730160344198,
+        "elo": 1602.7355416457558,
         "games": 32,
         "wins": 18
       },
       {
         "team_id": "7",
         "team": "Denver Nuggets",
-        "elo": 1597.499387524241,
-        "games": 30,
+        "elo": 1585.8144571283087,
+        "games": 31,
         "wins": 18
-      },
-      {
-        "team_id": "16",
-        "team": "Minnesota Timberwolves",
-        "elo": 1582.7052002769744,
-        "games": 33,
-        "wins": 21
       },
       {
         "team_id": "1",
         "team": "Atlanta Hawks",
-        "elo": 1578.2464034315312,
+        "elo": 1577.3089290428672,
         "games": 31,
         "wins": 18
       },
       {
         "team_id": "29",
         "team": "Memphis Grizzlies",
-        "elo": 1569.2176869285856,
+        "elo": 1568.2802125399216,
         "games": 34,
         "wins": 22
       },
       {
         "team_id": "20",
         "team": "Philadelphia 76ers",
-        "elo": 1566.738096240124,
+        "elo": 1565.80062185146,
         "games": 32,
         "wins": 21
       },
       {
         "team_id": "14",
         "team": "Miami Heat",
-        "elo": 1563.0271508019553,
+        "elo": 1562.0896764132913,
         "games": 32,
         "wins": 20
       },
       {
         "team_id": "19",
         "team": "Orlando Magic",
-        "elo": 1552.8470624893564,
+        "elo": 1551.9095881006924,
         "games": 31,
         "wins": 17
       },
       {
         "team_id": "6",
         "team": "Dallas Mavericks",
-        "elo": 1545.8520396720871,
+        "elo": 1544.9145652834231,
         "games": 30,
         "wins": 19
       },
       {
         "team_id": "22",
         "team": "Portland Trail Blazers",
-        "elo": 1539.346380019162,
+        "elo": 1538.408905630498,
         "games": 32,
         "wins": 17
       },
       {
         "team_id": "30",
         "team": "Charlotte Hornets",
-        "elo": 1529.4099554064921,
+        "elo": 1528.4724810178282,
         "games": 31,
         "wins": 13
       },
       {
         "team_id": "21",
         "team": "Phoenix Suns",
-        "elo": 1518.4540303793563,
-        "games": 31,
-        "wins": 15
-      },
-      {
-        "team_id": "5",
-        "team": "Cleveland Cavaliers",
-        "elo": 1498.004237773987,
-        "games": 32,
-        "wins": 15
-      },
-      {
-        "team_id": "18",
-        "team": "New York Knicks",
-        "elo": 1497.2529186989916,
+        "elo": 1526.159272571501,
         "games": 32,
         "wins": 16
       },
       {
+        "team_id": "18",
+        "team": "New York Knicks",
+        "elo": 1496.3154443103276,
+        "games": 32,
+        "wins": 16
+      },
+      {
+        "team_id": "5",
+        "team": "Cleveland Cavaliers",
+        "elo": 1493.723788226041,
+        "games": 33,
+        "wins": 15
+      },
+      {
         "team_id": "4",
         "team": "Chicago Bulls",
-        "elo": 1475.9506515205164,
+        "elo": 1475.0131771318524,
         "games": 31,
         "wins": 13
       },
       {
         "team_id": "11",
         "team": "Indiana Pacers",
-        "elo": 1475.8933356539894,
+        "elo": 1474.9558612653254,
         "games": 32,
         "wins": 14
       },
       {
         "team_id": "9",
         "team": "Golden State Warriors",
-        "elo": 1453.931972377903,
-        "games": 32,
+        "elo": 1448.903885798902,
+        "games": 33,
         "wins": 16
       },
       {
         "team_id": "28",
         "team": "Toronto Raptors",
-        "elo": 1425.178075049407,
-        "games": 31,
-        "wins": 12
+        "elo": 1435.087173276377,
+        "games": 32,
+        "wins": 13
       },
       {
         "team_id": "17",
         "team": "Brooklyn Nets",
-        "elo": 1372.852808778644,
+        "elo": 1371.91533438998,
         "games": 32,
         "wins": 12
       },
       {
         "team_id": "27",
         "team": "Washington Wizards",
-        "elo": 1329.849922834547,
+        "elo": 1328.912448445883,
         "games": 33,
         "wins": 12
       },
       {
         "team_id": "26",
         "team": "Utah Jazz",
-        "elo": 1329.8008352323002,
+        "elo": 1328.8633608436362,
         "games": 33,
         "wins": 9
       },
       {
         "team_id": "12",
         "team": "LA Clippers",
-        "elo": 1316.9639963328818,
+        "elo": 1316.0265219442178,
         "games": 31,
         "wins": 6
       },
       {
         "team_id": "3",
         "team": "New Orleans Pelicans",
-        "elo": 1258.873224065492,
-        "games": 33,
+        "elo": 1251.6732165034534,
+        "games": 34,
         "wins": 8
       },
       {
         "team_id": "15",
         "team": "Milwaukee Bucks",
-        "elo": 1251.776531995502,
+        "elo": 1250.839057606838,
         "games": 33,
         "wins": 5
       },
       {
         "team_id": "23",
         "team": "Sacramento Kings",
-        "elo": 1199.3302301753113,
+        "elo": 1198.3927557866473,
         "games": 30,
         "wins": 4
       }
@@ -23559,11 +23559,207 @@
         "away_rating_after": 1569.2176869285856,
         "home_rating_change": 16.5839304023948,
         "away_rating_change": -6.972172352906455
+      },
+      {
+        "game_id": "401910207",
+        "start": "2026-12-29T00:30Z",
+        "home": "Toronto Raptors",
+        "away": "New Orleans Pelicans",
+        "home_rating": 1425.178075049407,
+        "away_rating": 1258.873224065492,
+        "home_probability": 0.5108060153720106,
+        "away_probability": 0.48919398462798935,
+        "home_context": {
+          "rest": 1,
+          "travel": 1690.1010385992247,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 1,
+          "travel": 558.5548107906129,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.3321658836476127,
+        "away_sos": 0.4345372378342018,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.7179076549355676,
+        "base_away_probability": 0.28209234506443237,
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "submitted",
+          "away": "submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_02_00PM.pdf",
+          "published_at": "2026-12-28T14:00:00-05:00",
+          "sha256": "7106c6c08819b991829f33dc7934eb68bcaa58ae9ded6dc020eb0121ac8e913d"
+        },
+        "injury_status": "complete",
+        "kind": "current_method_replay",
+        "forecast_cutoff": "2026-12-28T19:03:50.787073+00:00",
+        "replay_input_basis": "captured_report_and_prior_player_history",
+        "eligible_for_evaluation": true,
+        "home_win": 1,
+        "home_score": 108,
+        "away_score": 95,
+        "home_rating_after": 1435.871846350299,
+        "away_rating_after": 1252.4578895773755,
+        "home_rating_change": 10.693771300891967,
+        "away_rating_change": -6.415334488116514
+      },
+      {
+        "game_id": "401910208",
+        "start": "2026-12-29T01:00Z",
+        "home": "Boston Celtics",
+        "away": "Cleveland Cavaliers",
+        "home_rating": 1703.386835279763,
+        "away_rating": 1498.004237773987,
+        "home_probability": 0.8209354031530852,
+        "away_probability": 0.17906459684691478,
+        "home_context": {
+          "rest": 2,
+          "travel": 0.0,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 0,
+          "travel": 884.4240981267244,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.48300390547633193,
+        "away_sos": 0.6450876799074142,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.8322808738812495,
+        "base_away_probability": 0.1677191261187505,
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "submitted",
+          "away": "submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_02_00PM.pdf",
+          "published_at": "2026-12-28T14:00:00-05:00",
+          "sha256": "7106c6c08819b991829f33dc7934eb68bcaa58ae9ded6dc020eb0121ac8e913d"
+        },
+        "injury_status": "complete",
+        "kind": "current_method_replay",
+        "forecast_cutoff": "2026-12-28T19:03:50.787073+00:00",
+        "replay_input_basis": "captured_report_and_prior_player_history",
+        "eligible_for_evaluation": true,
+        "home_win": 1,
+        "home_score": 134,
+        "away_score": 120,
+        "home_rating_after": 1711.4161133001949,
+        "away_rating_after": 1494.3415956387255,
+        "home_rating_change": 8.18207933517374,
+        "away_rating_change": -3.5098408205194573
+      },
+      {
+        "game_id": "401910209",
+        "start": "2026-12-29T02:00Z",
+        "home": "Phoenix Suns",
+        "away": "Golden State Warriors",
+        "home_rating": 1518.4540303793563,
+        "away_rating": 1453.931972377903,
+        "home_probability": 0.6788551914305189,
+        "away_probability": 0.32114480856948113,
+        "home_context": {
+          "rest": 1,
+          "travel": 1422.5474036613373,
+          "timezone_change": -1.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 0,
+          "travel": 1050.8169880078844,
+          "timezone_change": 1.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.498901512941035,
+        "away_sos": 0.4893975902514802,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.6650861904770028,
+        "base_away_probability": 0.3349138095229972,
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "submitted",
+          "away": "not_submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_02_00PM.pdf",
+          "published_at": "2026-12-28T14:00:00-05:00",
+          "sha256": "7106c6c08819b991829f33dc7934eb68bcaa58ae9ded6dc020eb0121ac8e913d"
+        },
+        "injury_status": "partial_or_unsubmitted",
+        "kind": "current_method_replay",
+        "forecast_cutoff": "2026-12-28T19:03:50.787073+00:00",
+        "replay_input_basis": "captured_report_and_prior_player_history",
+        "eligible_for_evaluation": true,
+        "home_win": 1,
+        "home_score": 110,
+        "away_score": 107,
+        "home_rating_after": 1526.6253431711698,
+        "away_rating_after": 1449.3699563985706,
+        "home_rating_change": 8.490979767793078,
+        "away_rating_change": -4.242349003352956
+      },
+      {
+        "game_id": "401910210",
+        "start": "2026-12-29T03:30Z",
+        "home": "Denver Nuggets",
+        "away": "Minnesota Timberwolves",
+        "home_rating": 1597.499387524241,
+        "away_rating": 1582.7052002769744,
+        "home_probability": 0.741465514119467,
+        "away_probability": 0.25853448588053296,
+        "home_context": {
+          "rest": 0,
+          "travel": 0.0,
+          "timezone_change": 0.0,
+          "opening_prior": false
+        },
+        "away_context": {
+          "rest": 0,
+          "travel": 1524.9822675056419,
+          "timezone_change": 1.0,
+          "opening_prior": false
+        },
+        "home_sos": 0.5706232492997199,
+        "away_sos": 0.5576087497288478,
+        "model_version": "1.0.0",
+        "base_home_probability": 0.6065013506133531,
+        "base_away_probability": 0.3934986493866469,
+        "forecast_model_sha256": "1f18759d619759d5c28fe20dd1d034b6dcf82d521aab1e18f3d58c29ba62a14c",
+        "injury_coverage": {
+          "home": "submitted",
+          "away": "submitted"
+        },
+        "injury_source": {
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_09_45PM.pdf",
+          "published_at": "2026-12-28T21:45:00-05:00",
+          "sha256": "a540c885a4848634e2562cb15b49ce2e004d4d4f6dff07e60215b8330daefa3e"
+        },
+        "injury_status": "complete",
+        "kind": "current_method_replay",
+        "forecast_cutoff": "2026-12-29T02:59:10.990700+00:00",
+        "replay_input_basis": "captured_report_and_prior_player_history",
+        "eligible_for_evaluation": true,
+        "home_win": 0,
+        "home_score": 101,
+        "away_score": 113,
+        "home_rating_after": 1585.8144571283087,
+        "away_rating_after": 1606.4972998856394,
+        "home_rating_change": -11.213526606936966,
+        "away_rating_change": 24.263503397660315
       }
     ],
     "replay_policy": "current-method-v1"
   },
-  "input_sha256": "602f2c912531ffc0336bed3831546ba04fd3baa6a508d9ff36219158fd44aa3f",
-  "source_result_sha256": "17d91368369319ceee69b8342688ac78ad265b9a9149bf8954116c138196d0f1",
+  "input_sha256": "12e871b47cb411bc310306580ede33b335a17be835fadc8dcc77a9ddaecdad9c",
+  "source_result_sha256": "47c65bf64b4b8bd5bc30e6ae0ea2e8198fa8a38d20d94e88ad7663e6015a9893",
   "provenance": "Current-method retrospective reconstruction; original issued forecasts and chronological backtests remain separate."
 }
